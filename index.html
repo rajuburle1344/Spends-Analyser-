@@ -10,13 +10,9 @@
   <meta name="apple-mobile-web-app-title" content="Spend Analyser" />
   <title>Spend Analyser</title>
 
-  <!-- Inline Web App Manifest for PWA / PWABuilder Android APK Packaging -->
-  <link rel="manifest" href='data:application/manifest+json;charset=utf-8,%7B%22name%22%3A%22Spend%20Analyser%22%2C%22short_name%22%3A%22Spend%22%2C%22description%22%3A%22Offline%20personal%203-category%20daily%20spend%20tracker%22%2C%22start_url%22%3A%22.%2F%22%2C%22scope%22%3A%22.%2F%22%2C%22display%22%3A%22standalone%22%2C%22orientation%22%3A%22portrait%22%2C%22background_color%22%3A%22%23000000%22%2C%22theme_color%22%3A%22%23000000%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20512%20512%27%3E%3Crect%20width%3D%27512%27%20height%3D%27512%27%20rx%3D%27112%27%20fill%3D%27%23000000%27%2F%3E%3Crect%20x%3D%2748%27%20y%3D%2748%27%20width%3D%27416%27%20height%3D%27416%27%20rx%3D%2784%27%20fill%3D%27%23BFF057%27%2F%3E%3Ctext%20x%3D%27256%27%20y%3D%27325%27%20font-family%3D%27sans-serif%27%20font-size%3D%27230%27%20font-weight%3D%27900%27%20fill%3D%27%23000000%27%20text-anchor%3D%27middle%27%3E%E2%82%B9%3C%2Ftext%3E%3C%2Fsvg%3E%22%2C%22sizes%22%3A%22192x192%22%2C%22type%3A%22image%2Fsvg%2Bxml%22%2C%22purpose%22%3A%22any%20maskable%22%7D%2C%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20512%20512%27%3E%3Crect%20width%3D%27512%27%20height%3D%27512%27%20rx%3D%27112%27%20fill%3D%27%23000000%27%2F%3E%3Crect%20x%3D%2748%27%20y%3D%2748%27%20width%3D%27416%27%20height%3D%27416%27%20rx%3D%2784%27%20fill%3D%27%23BFF057%27%2F%3E%3Ctext%20x%3D%27256%27%20y%3D%27325%27%20font-family%3D%27sans-serif%27%20font-size%3D%27230%27%20font-weight%3D%27900%27%20fill%3D%27%23000000%27%20text-anchor%3D%27middle%27%3E%E2%82%B9%3C%2Ftext%3E%3C%2Fsvg%3E%22%2C%22sizes%22%3A%22512x512%22%2C%22type%3D%22image%2Fsvg%2Bxml%22%2C%22purpose%22%3A%22any%20maskable%22%7D%5D%7D' />
+  <link rel="manifest" href='data:application/manifest+json;charset=utf-8,%7B%22name%22%3A%22Spend%20Analyser%22%2C%22short_name%22%3A%22Spend%22%2C%22description%22%3A%22Offline%20personal%203-category%20daily%20spend%20tracker%22%2C%22start_url%22%3A%22.%2F%22%2C%22scope%22%3A%22.%2F%22%2C%22display%22%3A%22standalone%22%2C%22orientation%22%3A%22portrait%22%2C%22background_color%22%3A%22%23000000%22%2C%22theme_color%22%3A%22%23000000%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20512%20512%27%3E%3Crect%20width%3D%27512%27%20height%3D%27512%27%20rx%3D%27112%27%20fill%3D%27%23000000%27%2F%3E%3Crect%20x%3D%2748%27%20y%3D%2748%27%20width%3D%27416%27%20height%3D%27416%27%20rx%3D%2784%27%20fill%3D%27%23BFF057%27%2F%3E%3Ctext%20x%3D%27256%27%20y%3D%27325%27%20font-family%3D%27sans-serif%27%20font-size%3D%27230%27%20font-weight%3D%27900%27%20fill%3D%27%23000000%27%20text-anchor%3D%27middle%27%3E%E2%82%B9%3C%2Ftext%3E%3C%2Fsvg%3E%22%2C%22sizes%22%3A%22192x192%22%2C%22type%3A%22image%2Fsvg%2Bxml%22%2C%22purpose%22%3A%22any%20maskable%22%7D%2C%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20512%20512%27%3E%3Crect%20width%3D%27512%27%20height%3D%27512%27%20rx%3D%27112%27%20fill%3D%27%23000000%27%2F%3E%3Crect%20x%3D%2748%27%20y%3D%2748%27%20width%3D%27416%27%20height%3D%27416%27%20rx%3D%2784%27%20fill%3D%27%23BFF057%27%2F%3E%3Ctext%20x%3D%27256%27%20y%3D%27325%27%20font-family%3D%27sans-serif%27%20font-size%3D%27230%27%20font-weight%3D%27900%27%20fill%3D%27%23000000%27%20text-anchor%3D%27middle%27%3E%E2%82%B9%3C%2Ftext%3E%3C%2Fsvg%3E%22%2C%22sizes%22%3A%22512x512%22%2C%22type%3A%22image%2Fsvg%2Bxml%22%2C%22purpose%22%3A%22any%20maskable%22%7D%5D%7D' />
 
   <style>
-    /* ==========================================================================
-       DESIGN TOKENS (OLED BLACK / PURE WHITE + LIME #BFF057 HERO & CATEGORY ACCENTS)
-       ========================================================================== */
     :root,
     [data-theme="dark"] {
       --bg-page: #000000;
@@ -30,11 +26,7 @@
       --text-muted: #6b7280;
       --accent-solid: #ffffff;
       --accent-text: #000000;
-
-      /* Clean Monochrome Header */
       --header-bg: rgba(0, 0, 0, 0.84);
-
-      /* Lime Chartreuse Remaining Balance Hero Tokens */
       --lime-bg: #bff057;
       --lime-text: #000000;
       --lime-sub: rgba(0, 0, 0, 0.68);
@@ -42,22 +34,17 @@
       --lime-fill: #000000;
       --lime-pill-bg: rgba(0, 0, 0, 0.1);
       --lime-divider: rgba(0, 0, 0, 0.14);
-
-      /* Neutral Monochrome Frosted Glass Bottom Dock */
       --dock-bg: rgba(24, 24, 27, 0.78);
       --dock-border: rgba(255, 255, 255, 0.14);
       --dock-shadow: 0 14px 36px rgba(0, 0, 0, 0.75);
       --dock-active-bg: rgba(255, 255, 255, 0.14);
       --dock-active-text: #ffffff;
-
-      /* Category Accent Colors */
       --cat-essentials: #2563eb;
       --cat-essentials-bg: rgba(37, 99, 235, 0.16);
       --cat-extra: #10b981;
       --cat-extra-bg: rgba(16, 185, 129, 0.16);
       --cat-transport: #f59e0b;
       --cat-transport-bg: rgba(245, 158, 11, 0.16);
-
       --modal-backdrop: rgba(0, 0, 0, 0.8);
     }
 
@@ -73,11 +60,7 @@
       --text-muted: #9ca3af;
       --accent-solid: #000000;
       --accent-text: #ffffff;
-
-      /* Clean Monochrome Header */
       --header-bg: rgba(255, 255, 255, 0.86);
-
-      /* Lime Chartreuse Remaining Balance Hero Tokens */
       --lime-bg: #bff057;
       --lime-text: #000000;
       --lime-sub: rgba(0, 0, 0, 0.68);
@@ -85,28 +68,20 @@
       --lime-fill: #000000;
       --lime-pill-bg: rgba(0, 0, 0, 0.09);
       --lime-divider: rgba(0, 0, 0, 0.12);
-
-      /* Neutral Monochrome Frosted Glass Bottom Dock */
       --dock-bg: rgba(255, 255, 255, 0.82);
       --dock-border: rgba(0, 0, 0, 0.1);
       --dock-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
       --dock-active-bg: rgba(0, 0, 0, 0.08);
       --dock-active-text: #000000;
-
-      /* Category Accent Colors */
       --cat-essentials: #2563eb;
       --cat-essentials-bg: rgba(37, 99, 235, 0.12);
       --cat-extra: #10b981;
       --cat-extra-bg: rgba(16, 185, 129, 0.12);
       --cat-transport: #f59e0b;
       --cat-transport-bg: rgba(245, 158, 11, 0.14);
-
       --modal-backdrop: rgba(0, 0, 0, 0.45);
     }
 
-    /* ==========================================================================
-       BASE RESET & RESPONSIVE SHELL
-       ========================================================================== */
     * {
       box-sizing: border-box;
       margin: 0;
@@ -135,9 +110,6 @@
       gap: 14px;
     }
 
-    /* ==========================================================================
-       CLEAN MONOCHROME TOP HEADER
-       ========================================================================== */
     .top-header {
       position: sticky;
       top: 0;
@@ -208,9 +180,6 @@
       transform: scale(0.92);
     }
 
-    /* ==========================================================================
-       TAB PANELS & SURFACE CARDS
-       ========================================================================== */
     .tab-panel {
       display: none;
       flex-direction: column;
@@ -260,9 +229,6 @@
       color: var(--text-secondary);
     }
 
-    /* ==========================================================================
-       LIME GREEN (#BFF057) REMAINING BALANCE HERO CARDS (SPEND & OVERVIEW TABS)
-       ========================================================================== */
     .lime-hero-card {
       background-color: var(--lime-bg);
       color: var(--lime-text);
@@ -362,9 +328,6 @@
       color: var(--lime-text);
     }
 
-    /* ==========================================================================
-       TAB 1: SPEND ENTRY FORM & CATEGORY SELECTOR PILLS
-       ========================================================================== */
     .cat-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -571,9 +534,6 @@
       cursor: pointer;
     }
 
-    /* ==========================================================================
-       TAB 2: OVERVIEW CATEGORY BREAKDOWN CARDS
-       ========================================================================== */
     .cat-breakdown-list {
       display: flex;
       flex-direction: column;
@@ -632,16 +592,6 @@
       font-weight: 800;
     }
 
-    .mono-pill {
-      font-size: 0.72rem;
-      font-weight: 700;
-      padding: 3px 9px;
-      border-radius: 999px;
-      background-color: var(--bg-subtle);
-      border: 1px solid var(--border-hairline);
-      color: var(--text-primary);
-    }
-
     .cat-stat-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -681,7 +631,6 @@
       border-radius: 999px;
       transition: width 0.25s ease;
     }
-
 
     .cat-stat-head-right {
       display: inline-flex;
@@ -772,9 +721,6 @@
       color: var(--text-secondary);
     }
 
-    /* ==========================================================================
-       TAB 3: HISTORY (HORIZONTAL MONTH SCROLL & DAY-WISE GROUPED CARDS)
-       ========================================================================== */
     .month-scroll-strip {
       display: flex;
       align-items: center;
@@ -1031,9 +977,6 @@
       border-radius: 18px;
     }
 
-    /* ==========================================================================
-       CLEAN MONOCHROME iOS FROSTED GLASS FLOATING BOTTOM DOCK
-       ========================================================================== */
     .glass-dock-wrap {
       position: fixed;
       left: 0;
@@ -1103,9 +1046,6 @@
       color: var(--dock-active-text);
     }
 
-    /* ==========================================================================
-       MODALS & TOAST NOTIFICATION
-       ========================================================================== */
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -1175,9 +1115,6 @@
   <div id="toastBanner" class="toast-pill" role="status" aria-live="polite"></div>
 
   <div class="app-shell">
-    <!-- ======================================================================
-         CLEAN MONOCHROME TOP HEADER
-         ====================================================================== -->
     <header class="top-header">
       <div class="brand-group">
         <div class="brand-title">Spend Analyser</div>
@@ -1208,11 +1145,7 @@
       </div>
     </header>
 
-    <!-- ======================================================================
-         TAB 1: SPEND (LIME GREEN #BFF057 REMAINING BALANCE CARD + ENTRY FORM)
-         ====================================================================== -->
     <main id="panel-spend" class="tab-panel active">
-      <!-- Lime Chartreuse Remaining Balance Card -->
       <div class="lime-hero-card">
         <div class="lime-top-row">
           <span class="lime-label" id="spendMonthRemLabel">Month Remaining</span>
@@ -1231,14 +1164,12 @@
         </div>
       </div>
 
-      <!-- + Add New Spend Form Card -->
       <section class="card" aria-label="Add New Spend">
         <div class="section-row">
           <h2 class="section-title" id="formHeading">+ Add New Spend</h2>
           <span class="section-meta" id="catDailyTargetHint">₹150/day target</span>
         </div>
 
-        <!-- 3 Category Selector Buttons (Icon + Name Only) -->
         <div class="cat-grid" id="categorySelector">
           <button type="button" class="cat-pill active" data-cat="essentials">
             <span class="cat-icon-badge" aria-hidden="true">
@@ -1273,7 +1204,6 @@
         </div>
 
         <form id="spendForm" class="field-stack" novalidate>
-          <!-- Amount + Quick Chips -->
           <div class="field-group">
             <label class="field-label" for="amountInput">Amount (₹)</label>
             <input type="number" id="amountInput" class="input-ctrl amount-input" inputmode="decimal" step="any" min="0.01" placeholder="0" required />
@@ -1287,7 +1217,6 @@
             </div>
           </div>
 
-          <!-- Date + Exact Time -->
           <div class="two-col-row">
             <div class="field-group">
               <label class="field-label" for="dateInput">Date</label>
@@ -1299,7 +1228,6 @@
             </div>
           </div>
 
-          <!-- Short Note + Quick Note Chips -->
           <div class="field-group">
             <label class="field-label" for="noteInput">Short Note (Optional)</label>
             <input type="text" id="noteInput" class="input-ctrl" maxlength="60" placeholder="Coffee, Petrol, Eggs/Oats, Lunch, Groceries..." />
@@ -1312,7 +1240,6 @@
             </div>
           </div>
 
-          <!-- Multi-Month Advance Split -->
           <div class="field-group" id="splitControlGroup">
             <label class="field-label" for="splitSelect">Multi-Month Advance Split</label>
             <div class="split-row" id="splitRowGrid">
@@ -1329,7 +1256,6 @@
             </div>
           </div>
 
-          <!-- Live Routing / Split Preview -->
           <div class="route-preview-box" id="routePreviewBox">Routes to current active month.</div>
 
           <button type="submit" class="primary-btn" id="submitSpendBtn">Save Spend</button>
@@ -1337,7 +1263,6 @@
         </form>
       </section>
 
-      <!-- Editable Base Budget & Extra Income Card -->
       <section class="card" aria-label="Base Budget and Extra Income">
         <div class="section-row">
           <h2 class="section-title">Base Budget &amp; Extra Income</h2>
@@ -1382,9 +1307,6 @@
       </section>
     </main>
 
-    <!-- ======================================================================
-         TAB 2: OVERVIEW (LIME GREEN #BFF057 HERO CARD + 3 CATEGORY CARDS)
-         ====================================================================== -->
     <section id="panel-overview" class="tab-panel" aria-label="Budget Overview">
       <div class="lime-hero-card">
         <div class="lime-top-row">
@@ -1416,9 +1338,6 @@
       <div class="cat-breakdown-list" id="ovCategoryCards"></div>
     </section>
 
-    <!-- ======================================================================
-         TAB 3: HISTORY (HORIZONTAL MONTH SCROLL & DAY-WISE GROUPED LOGS)
-         ====================================================================== -->
     <section id="panel-history" class="tab-panel" aria-label="Spend History">
       <div class="month-scroll-strip" id="historyMonthStrip" role="tablist" aria-label="Select Month"></div>
 
@@ -1453,9 +1372,6 @@
     </section>
   </div>
 
-  <!-- ========================================================================
-       CLEAN MONOCHROME iOS FROSTED GLASS FLOATING BOTTOM DOCK
-       ======================================================================== -->
   <nav class="glass-dock-wrap" aria-label="Navigation">
     <div class="glass-dock">
       <button type="button" class="dock-btn active" data-tab="spend">
@@ -1485,9 +1401,6 @@
     </div>
   </nav>
 
-  <!-- ========================================================================
-       SETTINGS & BACKUP MODAL
-       ======================================================================== -->
   <div class="modal-backdrop" id="settingsModal" role="dialog" aria-modal="true">
     <div class="modal-box">
       <div class="section-row" style="margin-bottom: 0;">
@@ -1532,9 +1445,6 @@
     </div>
   </div>
 
-  <!-- ========================================================================
-       SPLIT SERIES DELETE MODAL
-       ======================================================================== -->
   <div class="modal-backdrop" id="splitDeleteModal" role="dialog" aria-modal="true">
     <div class="modal-box">
       <h3 class="section-title">Delete Split Entry</h3>
@@ -1545,9 +1455,6 @@
     </div>
   </div>
 
-  <!-- ========================================================================
-       GENERIC CONFIRMATION MODAL
-       ======================================================================== -->
   <div class="modal-backdrop" id="confirmModal" role="dialog" aria-modal="true">
     <div class="modal-box">
       <h3 class="section-title" id="confirmTitle">Confirm Action</h3>
@@ -1563,9 +1470,6 @@
     (function () {
       "use strict";
 
-      /* ======================================================================
-         INLINE BLOB SERVICE WORKER REGISTRATION (PWA / PWABUILDER SUPPORT)
-         ====================================================================== */
       function registerInlineServiceWorker() {
         try {
           if ("serviceWorker" in navigator && window.isSecureContext) {
@@ -1589,14 +1493,9 @@
             const swUrl = URL.createObjectURL(blob);
             navigator.serviceWorker.register(swUrl).catch(() => {});
           }
-        } catch (err) {
-          // Ignore on file:// or content:// origins
-        }
+        } catch (err) {}
       }
 
-      /* ======================================================================
-         CONSTANTS & DEFAULT STATE
-         ====================================================================== */
       const STORAGE_KEY = "spend_analyser_v4_data";
 
       const CATEGORY_META = {
@@ -1781,9 +1680,6 @@
         }
       }
 
-      /* ======================================================================
-         RUNTIME STATE
-         ====================================================================== */
       let appState = loadState();
       let activeTab = "spend";
       let expandedOverviewCat = null;
@@ -1795,9 +1691,6 @@
       let pendingSplitTx = null;
       let pendingConfirmCallback = null;
 
-      /* ======================================================================
-         TOAST & THEME
-         ====================================================================== */
       let toastTimer = null;
       function showToast(msg) {
         const el = document.getElementById("toastBanner");
@@ -1834,12 +1727,7 @@
         saveState();
       });
 
-      /* ======================================================================
-         BOTTOM GLASS DOCK NAVIGATION
-         ====================================================================== */
-      function switchTab(tab) {
-        activeTab = tab;
-        document.getElementById("ovCategoryCards").addEventListener("click", (e) => {
+      document.getElementById("ovCategoryCards").addEventListener("click", (e) => {
         const trigger = e.target.closest("[data-toggle-cat]") || e.target.closest(".cat-stat-card");
         if (!trigger) return;
         const catKey = trigger.getAttribute("data-toggle-cat") || trigger.getAttribute("data-ov-cat");
@@ -1848,7 +1736,9 @@
         renderApp();
       });
 
-      document.querySelectorAll(".dock-btn").forEach((btn) => {
+      function switchTab(tab) {
+        activeTab = tab;
+        document.querySelectorAll(".dock-btn").forEach((btn) => {
           btn.classList.toggle("active", btn.getAttribute("data-tab") === tab);
         });
         document.querySelectorAll(".tab-panel").forEach((panel) => {
@@ -1864,9 +1754,6 @@
         btn.addEventListener("click", () => switchTab(btn.getAttribute("data-tab")));
       });
 
-      /* ======================================================================
-         SPEND FORM INTERACTIONS
-         ====================================================================== */
       const amountInput = document.getElementById("amountInput");
       const dateInput = document.getElementById("dateInput");
       const timeInput = document.getElementById("timeInput");
@@ -1966,7 +1853,7 @@
         amountInput.value = "";
         noteInput.value = "";
         dateInput.value = getTodayISO();
-      extraIncomeDateInput.value = getTodayISO();
+        extraIncomeDateInput.value = getTodayISO();
         timeInput.value = getNowTimeHHMM();
         updateRoutePreview();
       }
@@ -2061,9 +1948,6 @@
         showToast(`Split ${formatINR(amt)} across ${count} months`);
       });
 
-      /* ======================================================================
-         HISTORY HORIZONTAL MONTH SCROLLER & FILTERS
-         ====================================================================== */
       function getMonthStripList() {
         const curYM = getCurrentYM();
         const ymSet = new Set([
@@ -2126,9 +2010,6 @@
         renderApp();
       });
 
-      /* ======================================================================
-         EDIT & DELETE HANDLERS
-         ====================================================================== */
       const splitDeleteModal = document.getElementById("splitDeleteModal");
 
       document.getElementById("dayGroupsContainer").addEventListener("click", (e) => {
@@ -2195,9 +2076,6 @@
         splitDeleteModal.classList.remove("open");
       });
 
-      /* ======================================================================
-         SETTINGS, BACKUP & CONFIRMATION MODALS
-         ====================================================================== */
       const settingsModal = document.getElementById("settingsModal");
       const confirmModal = document.getElementById("confirmModal");
 
@@ -2306,14 +2184,17 @@
               showToast("Invalid backup file");
               return;
             }
+            const defaultLimSum = CATEGORY_META.essentials.defaultLimit + CATEGORY_META.extra.defaultLimit + CATEGORY_META.transport.defaultLimit;
             appState = {
               theme: imported.theme === "light" ? "light" : appState.theme,
+              baseBudget: Math.max(0, Number(imported.baseBudget ?? appState.baseBudget ?? defaultLimSum)),
               limits: {
                 essentials: Math.max(0, Number(imported.limits?.essentials ?? appState.limits.essentials)),
                 extra: Math.max(0, Number(imported.limits?.extra ?? appState.limits.extra)),
                 transport: Math.max(0, Number(imported.limits?.transport ?? appState.limits.transport))
               },
-              transactions: imported.transactions.map(normalizeTx)
+              transactions: imported.transactions.map(normalizeTx),
+              incomes: Array.isArray(imported.incomes) ? imported.incomes.map(normalizeIncome) : []
             };
             applyTheme(appState.theme);
             saveState();
@@ -2362,10 +2243,6 @@
         );
       });
 
-
-      /* ======================================================================
-         BASE BUDGET & EXTRA INCOME HANDLERS
-         ====================================================================== */
       const baseBudgetInput = document.getElementById("baseBudgetInput");
       const extraIncomeAmountInput = document.getElementById("extraIncomeAmountInput");
       const extraIncomeNoteInput = document.getElementById("extraIncomeNoteInput");
@@ -2448,9 +2325,6 @@
         showToast("Extra income removed");
       });
 
-      /* ======================================================================
-         MAIN RENDER FUNCTION
-         ====================================================================== */
       function escapeHTML(str) {
         return str.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
       }
@@ -2460,11 +2334,9 @@
         const todayISO = getTodayISO();
         const curMonthName = formatMonthLabel(curYM);
 
-        // Daily target hint for currently selected category
         document.getElementById("catDailyTargetHint").textContent =
           `${formatDailyAllowance(appState.limits[selectedCategory] || 0)}/day target`;
 
-        // Active Month Calculations
         const curMonthTxs = appState.transactions.filter((t) => extractYM(t.date) === curYM);
         const catSpent = { essentials: 0, extra: 0, transport: 0 };
         const catTodaySpent = { essentials: 0, extra: 0, transport: 0 };
@@ -2513,7 +2385,6 @@
             .join("");
         }
 
-        // Tab 1: Lime Green (#BFF057) Remaining Balance Card
         document.getElementById("spendMonthRemLabel").textContent = `${curMonthName} Remaining`;
         document.getElementById("spendMonthRemVal").textContent = formatINR(totalRem);
         document.getElementById("spendBudgetRatioText").textContent =
@@ -2531,7 +2402,6 @@
           : `${activeEntryDate.slice(8, 10)}/${activeEntryDate.slice(5, 7)}`;
         document.getElementById("spendTodayBadge").textContent = `${datePrefix}: ${formatINR(entryDateTotal)}`;
 
-        // Tab 2: Overview Lime Green (#BFF057) Hero Card & 3 Category Cards
         document.getElementById("ovMonthLabel").textContent = curMonthName;
         document.getElementById("ovPctLeftBadge").textContent = totalRem < 0 ? "Over limit" : `${pctLeft}% left`;
         document.getElementById("ovRemainingVal").textContent = formatINR(totalRem);
@@ -2637,7 +2507,6 @@
           ovContainer.appendChild(card);
         });
 
-        // Tab 3: History Horizontal Month Scroller & Day-Wise Grouping
         renderHistoryMonthStrip();
 
         const histMonthTxs = appState.transactions.filter((t) => extractYM(t.date) === selectedHistoryMonth);
@@ -2732,12 +2601,10 @@
         });
       }
 
-      /* ======================================================================
-         INITIALIZE APP
-         ====================================================================== */
       registerInlineServiceWorker();
       applyTheme(appState.theme);
       dateInput.value = getTodayISO();
+      extraIncomeDateInput.value = getTodayISO();
       timeInput.value = getNowTimeHHMM();
       selectCategory("essentials");
       updateRoutePreview();
