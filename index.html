@@ -4,13 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <meta name="theme-color" content="#000000" />
-  <meta name="description" content="Offline personal 3-category daily spend tracker" />
+  <meta name="description" content="Offline personal daily spend tracker with custom categories" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="Spend Analyser" />
   <title>Spend Analyser</title>
 
-  <link rel="manifest" href='data:application/manifest+json;charset=utf-8,%7B%22name%22%3A%22Spend%20Analyser%22%2C%22short_name%22%3A%22Spend%22%2C%22description%22%3A%22Offline%20personal%203-category%20daily%20spend%20tracker%22%2C%22start_url%22%3A%22.%2F%22%2C%22scope%22%3A%22.%2F%22%2C%22display%22%3A%22standalone%22%2C%22orientation%22%3A%22portrait%22%2C%22background_color%22%3A%22%23000000%22%2C%22theme_color%22%3A%22%23000000%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20512%20512%27%3E%3Crect%20width%3D%27512%27%20height%3D%27512%27%20rx%3D%27112%27%20fill%3D%27%23000000%27%2F%3E%3Crect%20x%3D%2748%27%20y%3D%2748%27%20width%3D%27416%27%20height%3D%27416%27%20rx%3D%2784%27%20fill%3D%27%23BFF057%27%2F%3E%3Ctext%20x%3D%27256%27%20y%3D%27325%27%20font-family%3D%27sans-serif%27%20font-size%3D%27230%27%20font-weight%3D%27900%27%20fill%3D%27%23000000%27%20text-anchor%3D%27middle%27%3E%E2%82%B9%3C%2Ftext%3E%3C%2Fsvg%3E%22%2C%22sizes%22%3A%22192x192%22%2C%22type%3A%22image%2Fsvg%2Bxml%22%2C%22purpose%22%3A%22any%20maskable%22%7D%2C%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20512%20512%27%3E%3Crect%20width%3D%27512%27%20height%3D%27512%27%20rx%3D%27112%27%20fill%3D%27%23000000%27%2F%3E%3Crect%20x%3D%2748%27%20y%3D%2748%27%20width%3D%27416%27%20height%3D%27416%27%20rx%3D%2784%27%20fill%3D%27%23BFF057%27%2F%3E%3Ctext%20x%3D%27256%27%20y%3D%27325%27%20font-family%3D%27sans-serif%27%20font-size%3D%27230%27%20font-weight%3D%27900%27%20fill%3D%27%23000000%27%20text-anchor%3D%27middle%27%3E%E2%82%B9%3C%2Ftext%3E%3C%2Fsvg%3E%22%2C%22sizes%22%3A%22512x512%22%2C%22type%3A%22image%2Fsvg%2Bxml%22%2C%22purpose%22%3A%22any%20maskable%22%7D%5D%7D' />
+  <link rel="manifest" href='data:application/manifest+json;charset=utf-8,%7B%22name%22%3A%22Spend%20Analyser%22%2C%22short_name%22%3A%22Spend%22%2C%22description%22%3A%22Offline%20personal%20daily%20spend%20tracker%22%2C%22start_url%22%3A%22.%2F%22%2C%22scope%22%3A%22.%2F%22%2C%22display%22%3A%22standalone%22%2C%22orientation%22%3A%22portrait%22%2C%22background_color%22%3A%22%23000000%22%2C%22theme_color%22%3A%22%23000000%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20512%20512%27%3E%3Crect%20width%3D%27512%27%20height%3D%27512%27%20rx%3D%27112%27%20fill%3D%27%23000000%27%2F%3E%3Crect%20x%3D%2748%27%20y%3D%2748%27%20width%3D%27416%27%20height%3D%27416%27%20rx%3D%2784%27%20fill%3D%27%23BFF057%27%2F%3E%3Ctext%20x%3D%27256%27%20y%3D%27325%27%20font-family%3D%27sans-serif%27%20font-size%3D%27230%27%20font-weight%3D%27900%27%20fill%3D%27%23000000%27%20text-anchor%3D%27middle%27%3E%E2%82%B9%3C%2Ftext%3E%3C%2Fsvg%3E%22%2C%22sizes%3A%22192x192%22%2C%22type%3A%22image%2Fsvg%2Bxml%22%2C%22purpose%22%3A%22any%20maskable%22%7D%2C%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20512%20512%27%3E%3Crect%20width%3D%27512%27%20height%3D%27512%27%20rx%3D%27112%27%20fill%3D%27%23000000%27%2F%3E%3Crect%20x%3D%2748%27%20y%3D%2748%27%20width%3D%27416%27%20height%3D%27416%27%20rx%3D%2784%27%20fill%3D%27%23BFF057%27%2F%3E%3Ctext%20x%3D%27256%27%20y%3D%27325%27%20font-family%3D%27sans-serif%27%20font-size%3D%27230%27%20font-weight%3D%27900%27%20fill%3D%27%23000000%27%20text-anchor%3D%27middle%27%3E%E2%82%B9%3C%2Ftext%3E%3C%2Fsvg%3E%22%2C%22sizes%3A%22512x512%22%2C%22type%3A%22image%2Fsvg%2Bxml%22%2C%22purpose%22%3A%22any%20maskable%22%7D%5D%7D' />
 
   <style>
     :root,
@@ -125,19 +125,8 @@
       border-bottom: 1px solid var(--border-hairline);
     }
 
-    .brand-group {
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
-    }
-
-    .brand-title {
-      font-size: 1.25rem;
-      font-weight: 800;
-      letter-spacing: -0.025em;
-      color: var(--text-primary);
-    }
-
+    .brand-group { display: flex; flex-direction: column; gap: 2px; }
+    .brand-title { font-size: 1.25rem; font-weight: 800; letter-spacing: -0.025em; color: var(--text-primary); }
     .brand-subtitle {
       display: inline-flex;
       align-items: center;
@@ -148,19 +137,8 @@
       letter-spacing: 0.01em;
     }
 
-    .live-dot {
-      width: 6px;
-      height: 6px;
-      border-radius: 999px;
-      background-color: #10b981;
-      display: inline-block;
-    }
-
-    .header-actions {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
+    .live-dot { width: 6px; height: 6px; border-radius: 999px; background-color: #10b981; display: inline-block; }
+    .header-actions { display: flex; align-items: center; gap: 8px; }
 
     .icon-btn {
       width: 38px;
@@ -176,30 +154,14 @@
       transition: transform 0.12s ease;
     }
 
-    .icon-btn:active {
-      transform: scale(0.92);
-    }
+    .icon-btn:active { transform: scale(0.92); }
 
-    .tab-panel {
-      display: none;
-      flex-direction: column;
-      gap: 14px;
-      animation: panelFade 0.15s ease;
-    }
-
-    .tab-panel.active {
-      display: flex;
-    }
+    .tab-panel { display: none; flex-direction: column; gap: 14px; animation: panelFade 0.15s ease; }
+    .tab-panel.active { display: flex; }
 
     @keyframes panelFade {
-      from {
-        opacity: 0;
-        transform: translateY(4px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
     }
 
     .card {
@@ -209,25 +171,9 @@
       padding: 16px;
     }
 
-    .section-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      margin-bottom: 12px;
-    }
-
-    .section-title {
-      font-size: 0.95rem;
-      font-weight: 700;
-      letter-spacing: -0.01em;
-    }
-
-    .section-meta {
-      font-size: 0.75rem;
-      font-weight: 600;
-      color: var(--text-secondary);
-    }
+    .section-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 12px; }
+    .section-title { font-size: 0.95rem; font-weight: 700; letter-spacing: -0.01em; }
+    .section-meta { font-size: 0.75rem; font-weight: 600; color: var(--text-secondary); }
 
     .lime-hero-card {
       background-color: var(--lime-bg);
@@ -239,44 +185,11 @@
       gap: 12px;
     }
 
-    .lime-top-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-    }
-
-    .lime-label {
-      font-size: 0.72rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--lime-sub);
-    }
-
-    .lime-pill {
-      font-size: 0.72rem;
-      font-weight: 800;
-      padding: 4px 10px;
-      border-radius: 999px;
-      background-color: var(--lime-pill-bg);
-      color: var(--lime-text);
-    }
-
-    .lime-main-row {
-      display: flex;
-      align-items: flex-end;
-      justify-content: space-between;
-      gap: 12px;
-    }
-
-    .lime-balance-val {
-      font-size: 2.15rem;
-      font-weight: 800;
-      letter-spacing: -0.03em;
-      line-height: 1.05;
-      color: var(--lime-text);
-    }
+    .lime-top-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .lime-label { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--lime-sub); }
+    .lime-pill { font-size: 0.72rem; font-weight: 800; padding: 4px 10px; border-radius: 999px; background-color: var(--lime-pill-bg); color: var(--lime-text); }
+    .lime-main-row { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; }
+    .lime-balance-val { font-size: 2.15rem; font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; color: var(--lime-text); }
 
     .lime-side-box {
       background-color: var(--lime-pill-bg);
@@ -289,44 +202,11 @@
       flex-shrink: 0;
     }
 
-    .lime-side-label {
-      font-size: 0.64rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      color: var(--lime-sub);
-      white-space: nowrap;
-    }
-
-    .lime-side-val {
-      font-size: 1rem;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      color: var(--lime-text);
-      white-space: nowrap;
-    }
-
-    .lime-sub-caption {
-      font-size: 0.76rem;
-      font-weight: 600;
-      color: var(--lime-sub);
-      margin-top: 2px;
-    }
-
-    .lime-track {
-      width: 100%;
-      height: 7px;
-      border-radius: 999px;
-      background-color: var(--lime-track);
-      overflow: hidden;
-    }
-
-    .lime-fill {
-      height: 100%;
-      border-radius: 999px;
-      background-color: var(--lime-fill);
-      transition: width 0.25s ease;
-    }
+    .lime-side-label { font-size: 0.64rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: var(--lime-sub); white-space: nowrap; }
+    .lime-side-val { font-size: 1rem; font-weight: 800; letter-spacing: -0.02em; color: var(--lime-text); white-space: nowrap; }
+    .lime-sub-caption { font-size: 0.76rem; font-weight: 600; color: var(--lime-sub); margin-top: 2px; }
+    .lime-track { width: 100%; height: 7px; border-radius: 999px; background-color: var(--lime-track); overflow: hidden; }
+    .lime-fill { height: 100%; border-radius: 999px; background-color: var(--lime-fill); transition: width 0.25s ease; }
 
     .lime-bottom-metrics {
       display: grid;
@@ -336,38 +216,34 @@
       border-top: 1px solid var(--lime-divider);
     }
 
-    .lime-metric {
+    .lime-metric { display: flex; flex-direction: column; gap: 2px; }
+    .lime-metric span { font-size: 0.68rem; font-weight: 700; color: var(--lime-sub); text-transform: uppercase; letter-spacing: 0.03em; }
+    .lime-metric strong { font-size: 0.96rem; font-weight: 800; color: var(--lime-text); }
+
+    /* Horizontal scroll strip with identical card height/size + trailing + Add card */
+    .cat-scroll-strip {
       display: flex;
-      flex-direction: column;
-      gap: 2px;
-    }
-
-    .lime-metric span {
-      font-size: 0.68rem;
-      font-weight: 700;
-      color: var(--lime-sub);
-      text-transform: uppercase;
-      letter-spacing: 0.03em;
-    }
-
-    .lime-metric strong {
-      font-size: 0.96rem;
-      font-weight: 800;
-      color: var(--lime-text);
-    }
-
-    .cat-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      flex-direction: row;
       gap: 10px;
-      margin-bottom: 16px;
+      overflow-x: auto;
+      scroll-snap-type: x proximity;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      margin: 0 -4px 16px;
+      padding: 2px 4px 4px;
     }
+
+    .cat-scroll-strip::-webkit-scrollbar { display: none; }
 
     .cat-pill {
+      flex: 0 0 calc((100% - 20px) / 3.15);
+      min-width: 96px;
+      height: 92px;
+      scroll-snap-align: start;
       background-color: var(--bg-subtle);
       border: 1.5px solid var(--border-hairline);
       border-radius: 16px;
-      padding: 14px 8px;
+      padding: 12px 8px;
       text-align: center;
       cursor: pointer;
       color: var(--text-primary);
@@ -379,9 +255,7 @@
       transition: transform 0.12s ease, background-color 0.15s ease, border-color 0.15s ease;
     }
 
-    .cat-pill:active {
-      transform: scale(0.96);
-    }
+    .cat-pill:active { transform: scale(0.96); }
 
     .cat-icon-badge {
       width: 36px;
@@ -390,72 +264,40 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
+      flex-shrink: 0;
       transition: background-color 0.15s ease, color 0.15s ease;
     }
 
-    .cat-pill[data-cat="essentials"] .cat-icon-badge {
-      background-color: var(--cat-essentials-bg);
-      color: var(--cat-essentials);
-    }
-
-    .cat-pill[data-cat="extra"] .cat-icon-badge {
-      background-color: var(--cat-extra-bg);
-      color: var(--cat-extra);
-    }
-
-    .cat-pill[data-cat="transport"] .cat-icon-badge {
-      background-color: var(--cat-transport-bg);
-      color: var(--cat-transport);
-    }
-
-    .cat-pill[data-cat="essentials"].active {
-      background-color: var(--cat-essentials);
-      border-color: var(--cat-essentials);
-      color: #ffffff;
-    }
-
-    .cat-pill[data-cat="extra"].active {
-      background-color: var(--cat-extra);
-      border-color: var(--cat-extra);
-      color: #ffffff;
-    }
-
-    .cat-pill[data-cat="transport"].active {
-      background-color: var(--cat-transport);
-      border-color: var(--cat-transport);
-      color: #ffffff;
-    }
-
     .cat-pill.active .cat-icon-badge {
-      background-color: rgba(255, 255, 255, 0.22);
-      color: #ffffff;
+      background-color: rgba(255, 255, 255, 0.22) !important;
+      color: #ffffff !important;
     }
 
     .cat-pill-name {
-      font-size: 0.84rem;
+      font-size: 0.82rem;
       font-weight: 800;
       letter-spacing: -0.01em;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 100%;
     }
 
-    .field-stack {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .field-group {
-      display: flex;
-      flex-direction: column;
-      gap: 5px;
-    }
-
-    .field-label {
-      font-size: 0.72rem;
-      font-weight: 700;
+    .cat-add-pill {
+      border-style: dashed;
+      border-color: var(--border-strong);
+      background-color: transparent;
       color: var(--text-secondary);
-      text-transform: uppercase;
-      letter-spacing: 0.03em;
     }
+
+    .cat-add-pill .cat-icon-badge {
+      background-color: var(--bg-subtle);
+      color: var(--text-primary);
+    }
+
+    .field-stack { display: flex; flex-direction: column; gap: 12px; }
+    .field-group { display: flex; flex-direction: column; gap: 5px; }
+    .field-label { font-size: 0.72rem; font-weight: 700; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.03em; }
 
     .input-ctrl {
       width: 100%;
@@ -470,23 +312,9 @@
       transition: border-color 0.15s ease;
     }
 
-    .input-ctrl:focus {
-      border-color: var(--border-strong);
-    }
-
-    .amount-input {
-      font-size: 1.5rem;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      padding: 12px 14px;
-    }
-
-    .chip-strip {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-top: 2px;
-    }
+    .input-ctrl:focus { border-color: var(--border-strong); }
+    .amount-input { font-size: 1.5rem; font-weight: 800; letter-spacing: -0.02em; padding: 12px 14px; }
+    .chip-strip { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px; }
 
     .tap-chip {
       background-color: var(--bg-subtle);
@@ -500,25 +328,10 @@
       transition: transform 0.1s ease;
     }
 
-    .tap-chip:active {
-      transform: scale(0.94);
-    }
-
-    .two-col-row {
-      display: grid;
-      grid-template-columns: 1.25fr 0.75fr;
-      gap: 8px;
-    }
-
-    .split-row {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 8px;
-    }
-
-    .split-row.has-custom {
-      grid-template-columns: 1.4fr 0.6fr;
-    }
+    .tap-chip:active { transform: scale(0.94); }
+    .two-col-row { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 8px; }
+    .split-row { display: grid; grid-template-columns: 1fr; gap: 8px; }
+    .split-row.has-custom { grid-template-columns: 1.4fr 0.6fr; }
 
     .route-preview-box {
       background-color: var(--bg-subtle);
@@ -546,9 +359,7 @@
       transition: transform 0.12s ease, opacity 0.15s ease;
     }
 
-    .primary-btn:active {
-      transform: scale(0.98);
-    }
+    .primary-btn:active { transform: scale(0.98); }
 
     .secondary-btn {
       width: 100%;
@@ -573,11 +384,7 @@
       padding: 11px 13px;
     }
 
-    .theme-switch-label {
-      font-size: 0.84rem;
-      font-weight: 700;
-      color: var(--text-primary);
-    }
+    .theme-switch-label { font-size: 0.84rem; font-weight: 700; color: var(--text-primary); }
 
     .theme-switch-btn {
       background-color: var(--accent-solid);
@@ -590,33 +397,10 @@
       cursor: pointer;
     }
 
-    .cat-breakdown-list {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .cat-stat-card {
-      background-color: var(--bg-card);
-      border: 1px solid var(--border-hairline);
-      border-radius: 18px;
-      padding: 15px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .cat-stat-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-
-    .cat-stat-title-wrap {
-      display: flex;
-      align-items: center;
-      gap: 9px;
-    }
+    .cat-breakdown-list { display: flex; flex-direction: column; gap: 10px; }
+    .cat-stat-card { background-color: var(--bg-card); border: 1px solid var(--border-hairline); border-radius: 18px; padding: 15px; display: flex; flex-direction: column; gap: 10px; }
+    .cat-stat-head { display: flex; align-items: center; justify-content: space-between; }
+    .cat-stat-title-wrap { display: flex; align-items: center; gap: 9px; }
 
     .cat-stat-icon {
       width: 30px;
@@ -628,71 +412,14 @@
       flex-shrink: 0;
     }
 
-    .cat-stat-icon.essentials {
-      background-color: var(--cat-essentials-bg);
-      color: var(--cat-essentials);
-    }
-
-    .cat-stat-icon.extra {
-      background-color: var(--cat-extra-bg);
-      color: var(--cat-extra);
-    }
-
-    .cat-stat-icon.transport {
-      background-color: var(--cat-transport-bg);
-      color: var(--cat-transport);
-    }
-
-    .cat-stat-name {
-      font-size: 0.94rem;
-      font-weight: 800;
-    }
-
-    .cat-stat-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 6px;
-    }
-
-    .stat-box {
-      background-color: var(--bg-subtle);
-      border-radius: 10px;
-      padding: 8px 9px;
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
-    }
-
-    .stat-box span {
-      font-size: 0.65rem;
-      font-weight: 600;
-      color: var(--text-secondary);
-    }
-
-    .stat-box strong {
-      font-size: 0.85rem;
-      font-weight: 800;
-    }
-
-    .progress-track {
-      width: 100%;
-      height: 8px;
-      border-radius: 999px;
-      background-color: var(--bg-subtle);
-      overflow: hidden;
-    }
-
-    .progress-fill {
-      height: 100%;
-      border-radius: 999px;
-      transition: width 0.25s ease;
-    }
-
-    .cat-stat-head-right {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-    }
+    .cat-stat-name { font-size: 0.94rem; font-weight: 800; }
+    .cat-stat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+    .stat-box { background-color: var(--bg-subtle); border-radius: 10px; padding: 8px 9px; display: flex; flex-direction: column; gap: 2px; }
+    .stat-box span { font-size: 0.65rem; font-weight: 600; color: var(--text-secondary); }
+    .stat-box strong { font-size: 0.85rem; font-weight: 800; }
+    .progress-track { width: 100%; height: 8px; border-radius: 999px; background-color: var(--bg-subtle); overflow: hidden; }
+    .progress-fill { height: 100%; border-radius: 999px; transition: width 0.25s ease; }
+    .cat-stat-head-right { display: inline-flex; align-items: center; gap: 7px; }
 
     .cat-arrow-btn {
       width: 28px;
@@ -716,18 +443,8 @@
       border-color: var(--accent-solid);
     }
 
-    .cat-tx-drawer {
-      display: none;
-      flex-direction: column;
-      gap: 6px;
-      margin-top: 4px;
-      padding-top: 10px;
-      border-top: 1px solid var(--border-hairline);
-    }
-
-    .cat-tx-drawer.open {
-      display: flex;
-    }
+    .cat-tx-drawer { display: none; flex-direction: column; gap: 6px; margin-top: 4px; padding-top: 10px; border-top: 1px solid var(--border-hairline); }
+    .cat-tx-drawer.open { display: flex; }
 
     .cat-tx-mini-row {
       display: flex;
@@ -740,42 +457,11 @@
       border: 1px solid var(--border-hairline);
     }
 
-    .cat-tx-mini-left {
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
-      min-width: 0;
-      flex: 1;
-    }
-
-    .cat-tx-mini-title {
-      font-size: 0.84rem;
-      font-weight: 700;
-      color: var(--text-primary);
-      word-break: break-word;
-    }
-
-    .cat-tx-mini-meta {
-      font-size: 0.7rem;
-      color: var(--text-secondary);
-      font-weight: 600;
-    }
-
-    .cat-tx-mini-amt {
-      font-size: 0.88rem;
-      font-weight: 800;
-      color: var(--text-primary);
-      white-space: nowrap;
-    }
-
-    .cat-stat-foot {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      font-size: 0.73rem;
-      font-weight: 600;
-      color: var(--text-secondary);
-    }
+    .cat-tx-mini-left { display: flex; flex-direction: column; gap: 2px; min-width: 0; flex: 1; }
+    .cat-tx-mini-title { font-size: 0.84rem; font-weight: 700; color: var(--text-primary); word-break: break-word; }
+    .cat-tx-mini-meta { font-size: 0.7rem; color: var(--text-secondary); font-weight: 600; }
+    .cat-tx-mini-amt { font-size: 0.88rem; font-weight: 800; color: var(--text-primary); white-space: nowrap; }
+    .cat-stat-foot { display: flex; align-items: center; justify-content: space-between; font-size: 0.73rem; font-weight: 600; color: var(--text-secondary); }
 
     .month-scroll-strip {
       display: flex;
@@ -788,9 +474,7 @@
       padding: 2px 0 4px;
     }
 
-    .month-scroll-strip::-webkit-scrollbar {
-      display: none;
-    }
+    .month-scroll-strip::-webkit-scrollbar { display: none; }
 
     .month-tab-pill {
       scroll-snap-align: center;
@@ -809,19 +493,8 @@
       transition: all 0.15s ease;
     }
 
-    .month-tab-pill.active {
-      background-color: var(--accent-solid);
-      color: var(--accent-text);
-      border-color: var(--accent-solid);
-    }
-
-    .month-dot {
-      width: 5px;
-      height: 5px;
-      border-radius: 999px;
-      background-color: currentColor;
-      opacity: 0.85;
-    }
+    .month-tab-pill.active { background-color: var(--accent-solid); color: var(--accent-text); border-color: var(--accent-solid); }
+    .month-dot { width: 5px; height: 5px; border-radius: 999px; background-color: currentColor; opacity: 0.85; }
 
     .hist-month-summary {
       display: flex;
@@ -833,36 +506,11 @@
       padding: 12px 14px;
     }
 
-    .summary-col {
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
-    }
-
-    .summary-col.right {
-      text-align: right;
-    }
-
-    .hist-month-summary .summary-label {
-      font-size: 0.68rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      color: var(--text-secondary);
-    }
-
-    .hist-month-summary .summary-val {
-      font-size: 1.05rem;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-    }
-
-    .filter-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-top: 8px;
-    }
+    .summary-col { display: flex; flex-direction: column; gap: 2px; }
+    .summary-col.right { text-align: right; }
+    .hist-month-summary .summary-label { font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-secondary); }
+    .hist-month-summary .summary-val { font-size: 1.05rem; font-weight: 800; letter-spacing: -0.02em; }
+    .filter-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
 
     .filter-chip {
       padding: 6px 12px;
@@ -875,77 +523,18 @@
       cursor: pointer;
     }
 
-    .filter-chip.active {
-      background-color: var(--accent-solid);
-      color: var(--accent-text);
-      border-color: var(--accent-solid);
-    }
+    .filter-chip.active { background-color: var(--accent-solid); color: var(--accent-text); border-color: var(--accent-solid); }
 
-    .day-groups-list {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    .day-block {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-
-    .day-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 2px 4px;
-    }
-
-    .day-date-label {
-      font-size: 0.8rem;
-      font-weight: 700;
-      color: var(--text-secondary);
-    }
-
-    .day-total-label {
-      font-size: 0.84rem;
-      font-weight: 800;
-      color: var(--text-primary);
-    }
-
-    .day-card {
-      background-color: var(--bg-card);
-      border: 1px solid var(--border-hairline);
-      border-radius: 18px;
-      overflow: hidden;
-    }
-
-    .tx-item {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding: 13px 14px;
-      border-bottom: 1px solid var(--border-hairline);
-    }
-
-    .tx-item:last-child {
-      border-bottom: none;
-    }
-
-    .tx-left {
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-      min-width: 0;
-      flex: 1;
-    }
-
-    .tx-tags {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 5px;
-    }
+    .day-groups-list { display: flex; flex-direction: column; gap: 14px; }
+    .day-block { display: flex; flex-direction: column; gap: 6px; }
+    .day-header { display: flex; align-items: center; justify-content: space-between; padding: 2px 4px; }
+    .day-date-label { font-size: 0.8rem; font-weight: 700; color: var(--text-secondary); }
+    .day-total-label { font-size: 0.84rem; font-weight: 800; color: var(--text-primary); }
+    .day-card { background-color: var(--bg-card); border: 1px solid var(--border-hairline); border-radius: 18px; overflow: hidden; }
+    .tx-item { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 13px 14px; border-bottom: 1px solid var(--border-hairline); }
+    .tx-item:last-child { border-bottom: none; }
+    .tx-left { display: flex; flex-direction: column; gap: 4px; min-width: 0; flex: 1; }
+    .tx-tags { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; }
 
     .badge {
       font-size: 0.66rem;
@@ -960,54 +549,11 @@
       gap: 4px;
     }
 
-    .badge.cat-essentials {
-      background-color: var(--cat-essentials-bg);
-      color: var(--cat-essentials);
-      border-color: transparent;
-    }
-
-    .badge.cat-extra {
-      background-color: var(--cat-extra-bg);
-      color: var(--cat-extra);
-      border-color: transparent;
-    }
-
-    .badge.cat-transport {
-      background-color: var(--cat-transport-bg);
-      color: var(--cat-transport);
-      border-color: transparent;
-    }
-
-    .badge.solid {
-      background-color: var(--accent-solid);
-      color: var(--accent-text);
-      border-color: transparent;
-    }
-
-    .tx-note {
-      font-size: 0.92rem;
-      font-weight: 700;
-      word-break: break-word;
-    }
-
-    .tx-time {
-      font-size: 0.72rem;
-      color: var(--text-secondary);
-      font-weight: 600;
-    }
-
-    .tx-right {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      flex-shrink: 0;
-    }
-
-    .tx-amount {
-      font-size: 0.96rem;
-      font-weight: 800;
-      margin-right: 2px;
-    }
+    .badge.solid { background-color: var(--accent-solid); color: var(--accent-text); border-color: transparent; }
+    .tx-note { font-size: 0.92rem; font-weight: 700; word-break: break-word; }
+    .tx-time { font-size: 0.72rem; color: var(--text-secondary); font-weight: 600; }
+    .tx-right { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+    .tx-amount { font-size: 0.96rem; font-weight: 800; margin-right: 2px; }
 
     .mini-icon-btn {
       width: 30px;
@@ -1033,17 +579,7 @@
       border-radius: 18px;
     }
 
-    .glass-dock-wrap {
-      position: fixed;
-      left: 0;
-      right: 0;
-      bottom: 14px;
-      z-index: 40;
-      display: flex;
-      justify-content: center;
-      padding: 0 18px;
-      pointer-events: none;
-    }
+    .glass-dock-wrap { position: fixed; left: 0; right: 0; bottom: 14px; z-index: 40; display: flex; justify-content: center; padding: 0 18px; pointer-events: none; }
 
     .glass-dock {
       pointer-events: auto;
@@ -1077,30 +613,10 @@
       transition: transform 0.12s ease, background-color 0.16s ease, color 0.16s ease;
     }
 
-    .dock-btn:active {
-      transform: scale(0.94);
-    }
-
-    .dock-btn svg {
-      width: 19px;
-      height: 19px;
-      stroke: currentColor;
-      fill: none;
-      stroke-width: 2.1;
-      stroke-linecap: round;
-      stroke-linejoin: round;
-    }
-
-    .dock-btn span {
-      font-size: 0.68rem;
-      font-weight: 700;
-      letter-spacing: 0.01em;
-    }
-
-    .dock-btn.active {
-      background-color: var(--dock-active-bg);
-      color: var(--dock-active-text);
-    }
+    .dock-btn:active { transform: scale(0.94); }
+    .dock-btn svg { width: 19px; height: 19px; stroke: currentColor; fill: none; stroke-width: 2.1; stroke-linecap: round; stroke-linejoin: round; }
+    .dock-btn span { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.01em; }
+    .dock-btn.active { background-color: var(--dock-active-bg); color: var(--dock-active-text); }
 
     .modal-backdrop {
       position: fixed;
@@ -1115,9 +631,7 @@
       padding: 18px;
     }
 
-    .modal-backdrop.open {
-      display: flex;
-    }
+    .modal-backdrop.open { display: flex; }
 
     .modal-box {
       width: 100%;
@@ -1133,24 +647,19 @@
       gap: 14px;
     }
 
-    .limits-row {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 8px;
-    }
+    .limits-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+    .backup-actions-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .json-paste-area { min-height: 76px; resize: vertical; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 0.75rem; }
 
-    .backup-actions-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 8px;
+    .color-swatches { display: flex; flex-wrap: wrap; gap: 8px; }
+    .swatch-btn {
+      width: 32px;
+      height: 32px;
+      border-radius: 999px;
+      border: 2px solid transparent;
+      cursor: pointer;
     }
-
-    .json-paste-area {
-      min-height: 76px;
-      resize: vertical;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 0.75rem;
-    }
+    .swatch-btn.active { border-color: var(--text-primary); transform: scale(1.1); }
 
     .toast-pill {
       position: fixed;
@@ -1170,10 +679,7 @@
       white-space: nowrap;
     }
 
-    .toast-pill.show {
-      opacity: 1;
-      transform: translateX(-50%) translateY(0);
-    }
+    .toast-pill.show { opacity: 1; transform: translateX(-50%) translateY(0); }
   </style>
 </head>
 <body>
@@ -1221,38 +727,7 @@
           <span class="section-meta" id="catDailyTargetHint">₹150/day target</span>
         </div>
 
-        <div class="cat-grid" id="categorySelector">
-          <button type="button" class="cat-pill active" data-cat="essentials">
-            <span class="cat-icon-badge" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
-                <line x1="3" y1="6" x2="21" y2="6"></line>
-                <path d="M16 10a4 4 0 0 1-8 0"></path>
-              </svg>
-            </span>
-            <span class="cat-pill-name">Essentials</span>
-          </button>
-
-          <button type="button" class="cat-pill" data-cat="extra">
-            <span class="cat-icon-badge" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
-              </svg>
-            </span>
-            <span class="cat-pill-name">Extra</span>
-          </button>
-
-          <button type="button" class="cat-pill" data-cat="transport">
-            <span class="cat-icon-badge" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="5.5" cy="17.5" r="3.5"></circle>
-                <circle cx="18.5" cy="17.5" r="3.5"></circle>
-                <path d="M15 6a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm-3 11.5V14l-3-3 4-3 2 3h2"></path>
-              </svg>
-            </span>
-            <span class="cat-pill-name">Transport</span>
-          </button>
-        </div>
+        <div class="cat-scroll-strip" id="categorySelector"></div>
 
         <form id="spendForm" class="field-stack" novalidate>
           <div class="field-group">
@@ -1370,8 +845,8 @@
             <div class="lime-balance-val" id="ovRemainingVal">₹18,000</div>
             <div class="lime-sub-caption">Overall Remaining Balance</div>
           </div>
-          <div class="lime-side-box" title="Remaining across Essentials, Extra, and Transport limits">
-            <span class="lime-side-label">3 Cats Rem</span>
+          <div class="lime-side-box" title="Remaining across all categories">
+            <span class="lime-side-label" id="ovCatsRemLabel">3 Cats Rem</span>
             <span class="lime-side-val" id="ovCatsRemVal">₹18,000</span>
           </div>
         </div>
@@ -1416,13 +891,7 @@
         </div>
 
         <input type="search" id="historySearchInput" class="input-ctrl" placeholder="Search note or date..." />
-
-        <div class="filter-row" id="historyFilterRow">
-          <button type="button" class="filter-chip active" data-filter="all">All</button>
-          <button type="button" class="filter-chip" data-filter="essentials">Essentials</button>
-          <button type="button" class="filter-chip" data-filter="extra">Extra</button>
-          <button type="button" class="filter-chip" data-filter="transport">Transport</button>
-        </div>
+        <div class="filter-row" id="historyFilterRow"></div>
       </div>
 
       <div class="day-groups-list" id="dayGroupsContainer"></div>
@@ -1458,6 +927,40 @@
     </div>
   </nav>
 
+  <div class="modal-backdrop" id="addCategoryModal" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="section-row" style="margin-bottom: 0;">
+        <h3 class="section-title">Add New Category</h3>
+        <button type="button" class="mini-icon-btn" id="closeAddCategoryBtn" aria-label="Close">✕</button>
+      </div>
+
+      <form id="addCategoryForm" class="field-stack" novalidate>
+        <div class="field-group">
+          <label class="field-label" for="newCatNameInput">Category Name</label>
+          <input type="text" id="newCatNameInput" class="input-ctrl" maxlength="20" placeholder="e.g. Bills, Gym, Rent" required />
+        </div>
+
+        <div class="field-group">
+          <label class="field-label" for="newCatLimitInput">Monthly Limit (₹)</label>
+          <input type="number" id="newCatLimitInput" class="input-ctrl" min="0" step="50" value="1500" required />
+        </div>
+
+        <div class="field-group">
+          <label class="field-label">Color</label>
+          <div class="color-swatches" id="newCatColorSwatches">
+            <button type="button" class="swatch-btn active" data-color="#ec4899" style="background:#ec4899;"></button>
+            <button type="button" class="swatch-btn" data-color="#8b5cf6" style="background:#8b5cf6;"></button>
+            <button type="button" class="swatch-btn" data-color="#06b6d4" style="background:#06b6d4;"></button>
+            <button type="button" class="swatch-btn" data-color="#ef4444" style="background:#ef4444;"></button>
+            <button type="button" class="swatch-btn" data-color="#84cc16" style="background:#84cc16;"></button>
+          </div>
+        </div>
+
+        <button type="submit" class="primary-btn" style="padding: 12px; font-size: 0.88rem;">Add Category</button>
+      </form>
+    </div>
+  </div>
+
   <div class="modal-backdrop" id="settingsModal" role="dialog" aria-modal="true">
     <div class="modal-box">
       <div class="section-row" style="margin-bottom: 0;">
@@ -1480,20 +983,7 @@
 
       <div class="field-group">
         <label class="field-label">Monthly Category Limits (₹)</label>
-        <div class="limits-row">
-          <div class="field-group">
-            <label class="field-label" for="limitInputEssentials">Essentials</label>
-            <input type="number" id="limitInputEssentials" class="input-ctrl" min="0" step="50" />
-          </div>
-          <div class="field-group">
-            <label class="field-label" for="limitInputExtra">Extra</label>
-            <input type="number" id="limitInputExtra" class="input-ctrl" min="0" step="50" />
-          </div>
-          <div class="field-group">
-            <label class="field-label" for="limitInputTransport">Transport</label>
-            <input type="number" id="limitInputTransport" class="input-ctrl" min="0" step="50" />
-          </div>
-        </div>
+        <div class="limits-grid" id="modalCategoryLimitsGrid"></div>
       </div>
 
       <button type="button" class="primary-btn" id="saveLimitsBtn" style="padding: 12px; font-size: 0.85rem;">Save Limits</button>
@@ -1543,57 +1033,43 @@
     (function () {
       "use strict";
 
-      function registerInlineServiceWorker() {
-        try {
-          if ("serviceWorker" in navigator && window.isSecureContext) {
-            const swCode = [
-              "const CACHE_NAME = 'spend-analyser-v1';",
-              "self.addEventListener('install', (e) => { self.skipWaiting(); });",
-              "self.addEventListener('activate', (e) => { e.waitUntil(self.clients.claim()); });",
-              "self.addEventListener('fetch', (e) => {",
-              "  if (e.request.method !== 'GET') return;",
-              "  e.respondWith(",
-              "    caches.open(CACHE_NAME).then((cache) =>",
-              "      fetch(e.request).then((res) => {",
-              "        if (res && res.status === 200) cache.put(e.request, res.clone());",
-              "        return res;",
-              "      }).catch(() => cache.match(e.request))",
-              "    )",
-              "  );",
-              "});"
-            ].join("\n");
-            const blob = new Blob([swCode], { type: "application/javascript" });
-            const swUrl = URL.createObjectURL(blob);
-            navigator.serviceWorker.register(swUrl).catch(() => {});
-          }
-        } catch (err) {}
-      }
-
       const STORAGE_KEY = "spend_analyser_v4_data";
-
-      const CATEGORY_META = {
-        essentials: {
-          label: "Essentials",
-          defaultLimit: 4500,
-          colorVar: "var(--cat-essentials)",
-          svg: `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>`
-        },
-        extra: {
-          label: "Extra",
-          defaultLimit: 11500,
-          colorVar: "var(--cat-extra)",
-          svg: `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>`
-        },
-        transport: {
-          label: "Transport",
-          defaultLimit: 2000,
-          colorVar: "var(--cat-transport)",
-          svg: `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="17.5" r="3.5"></circle><circle cx="18.5" cy="17.5" r="3.5"></circle><path d="M15 6a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm-3 11.5V14l-3-3 4-3 2 3h2"></path></svg>`
-        }
-      };
-
       const MONTH_NAMES_SHORT = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
       const DAY_NAMES_SHORT = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+
+      const DEFAULT_CATEGORIES = [
+        { key: "essentials", label: "Essentials", defaultLimit: 4500, color: "#2563eb", icon: "bag" },
+        { key: "extra", label: "Extra", defaultLimit: 11500, color: "#10b981", icon: "star" },
+        { key: "transport", label: "Transport", defaultLimit: 2000, color: "#f59e0b", icon: "bike" }
+      ];
+
+      function getCategorySvg(icon) {
+        if (icon === "star") {
+          return `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>`;
+        }
+        if (icon === "bike") {
+          return `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="17.5" r="3.5"></circle><circle cx="18.5" cy="17.5" r="3.5"></circle><path d="M15 6a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm-3 11.5V14l-3-3 4-3 2 3h2"></path></svg>`;
+        }
+        if (icon === "tag") {
+          return `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg>`;
+        }
+        return `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>`;
+      }
+
+      function hexToRgba(hex, alpha) {
+        const clean = String(hex || "#2563eb").replace("#", "");
+        const num = parseInt(clean.length === 3 ? clean.split("").map((c) => c + c).join("") : clean, 16);
+        if (!Number.isFinite(num)) return `rgba(37, 99, 235, ${alpha})`;
+        const r = (num >> 16) & 255;
+        const g = (num >> 8) & 255;
+        const b = num & 255;
+        return `rgba(${r}, ${g}, ${b}, ${alpha})`;
+      }
+
+      function slugKey(name) {
+        const base = String(name || "").toLowerCase().trim().replace(/[^a-z0-9]+/g, "_").replace(/^_|_$/g, "") || "cat";
+        return `${base}_${Math.random().toString(36).slice(2, 5)}`;
+      }
 
       function getTodayISO() {
         const d = new Date();
@@ -1606,18 +1082,12 @@
         return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
       }
 
-      function getCurrentYM() {
-        return getTodayISO().slice(0, 7);
-      }
-
+      function getCurrentYM() { return getTodayISO().slice(0, 7); }
       function getNowTimeHHMM() {
         const d = new Date();
         return `${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")}`;
       }
-
-      function extractYM(isoDate) {
-        return typeof isoDate === "string" && isoDate.length >= 7 ? isoDate.slice(0, 7) : getCurrentYM();
-      }
+      function extractYM(isoDate) { return typeof isoDate === "string" && isoDate.length >= 7 ? isoDate.slice(0, 7) : getCurrentYM(); }
 
       function shiftYM(ym, deltaMonths) {
         const [yStr, mStr] = ym.split("-");
@@ -1630,13 +1100,11 @@
         const origYear = parseInt(yStr, 10);
         const origMonthZero = parseInt(mStr, 10) - 1;
         const origDay = parseInt(dStr, 10);
-
         const targetTotalMonths = origYear * 12 + origMonthZero + deltaMonths;
         const targetYear = Math.floor(targetTotalMonths / 12);
         const targetMonthZero = ((targetTotalMonths % 12) + 12) % 12;
         const maxDayInTarget = new Date(targetYear, targetMonthZero + 1, 0).getDate();
         const clampedDay = Math.min(origDay, maxDayInTarget);
-
         return `${targetYear}-${String(targetMonthZero + 1).padStart(2, "0")}-${String(clampedDay).padStart(2, "0")}`;
       }
 
@@ -1661,9 +1129,7 @@
         const num = Number(amount) || 0;
         const isNeg = num < 0;
         const absVal = Math.abs(num);
-        const fixed = typeof decimals === "number"
-          ? absVal.toFixed(decimals)
-          : (absVal % 1 === 0 ? String(absVal) : absVal.toFixed(2));
+        const fixed = typeof decimals === "number" ? absVal.toFixed(decimals) : (absVal % 1 === 0 ? String(absVal) : absVal.toFixed(2));
         const parts = fixed.split(".");
         parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
         return `${isNeg ? "-" : ""}₹${parts.join(".")}`;
@@ -1679,14 +1145,23 @@
         const base = Math.floor(cents / parts);
         const rem = cents - base * parts;
         const out = [];
-        for (let i = 0; i < parts; i++) {
-          out.push((base + (i < rem ? 1 : 0)) / 100);
-        }
+        for (let i = 0; i < parts; i++) out.push((base + (i < rem ? 1 : 0)) / 100);
         return out;
       }
 
-      function normalizeTx(raw) {
-        const cat = CATEGORY_META[raw.category] ? raw.category : "essentials";
+      function normalizeCategories(rawCats) {
+        const list = Array.isArray(rawCats) && rawCats.length ? rawCats : DEFAULT_CATEGORIES;
+        return list.map((c, idx) => ({
+          key: String(c.key || `cat_${idx}`),
+          label: String(c.label || `Category ${idx + 1}`).trim(),
+          defaultLimit: Math.max(0, Number(c.defaultLimit ?? 1000)),
+          color: String(c.color || "#2563eb"),
+          icon: c.icon || (idx === 0 ? "bag" : idx === 1 ? "star" : idx === 2 ? "bike" : "tag")
+        }));
+      }
+
+      function normalizeTx(raw, validKeys) {
+        const cat = validKeys.includes(raw.category) ? raw.category : (validKeys[0] || "essentials");
         return {
           id: String(raw.id || `${Date.now()}_${Math.random().toString(36).slice(2, 7)}`),
           category: cat,
@@ -1713,11 +1188,8 @@
         return {
           theme: "dark",
           baseBudget: 18000,
-          limits: {
-            essentials: CATEGORY_META.essentials.defaultLimit,
-            extra: CATEGORY_META.extra.defaultLimit,
-            transport: CATEGORY_META.transport.defaultLimit
-          },
+          categories: DEFAULT_CATEGORIES.map((c) => ({ ...c })),
+          limits: { essentials: 4500, extra: 11500, transport: 2000 },
           transactions: [],
           incomes: []
         };
@@ -1728,16 +1200,18 @@
           const raw = localStorage.getItem(STORAGE_KEY) || localStorage.getItem("spend_analyser_v3_data");
           if (!raw) return getDefaultState();
           const parsed = JSON.parse(raw);
-          const defaultLimSum = CATEGORY_META.essentials.defaultLimit + CATEGORY_META.extra.defaultLimit + CATEGORY_META.transport.defaultLimit;
+          const categories = normalizeCategories(parsed.categories);
+          const limits = {};
+          categories.forEach((c) => {
+            limits[c.key] = Math.max(0, Number(parsed.limits?.[c.key] ?? c.defaultLimit ?? 0));
+          });
+          const sumLimits = Object.values(limits).reduce((a, b) => a + b, 0);
           return {
             theme: parsed.theme === "light" ? "light" : "dark",
-            baseBudget: Math.max(0, Number(parsed.baseBudget ?? defaultLimSum)),
-            limits: {
-              essentials: Math.max(0, Number(parsed.limits?.essentials ?? CATEGORY_META.essentials.defaultLimit)),
-              extra: Math.max(0, Number(parsed.limits?.extra ?? CATEGORY_META.extra.defaultLimit)),
-              transport: Math.max(0, Number(parsed.limits?.transport ?? CATEGORY_META.transport.defaultLimit))
-            },
-            transactions: Array.isArray(parsed.transactions) ? parsed.transactions.map(normalizeTx) : [],
+            baseBudget: Math.max(0, Number(parsed.baseBudget ?? sumLimits)),
+            categories,
+            limits,
+            transactions: Array.isArray(parsed.transactions) ? parsed.transactions.map((t) => normalizeTx(t, categories.map((c) => c.key))) : [],
             incomes: Array.isArray(parsed.incomes) ? parsed.incomes.map(normalizeIncome) : []
           };
         } catch (err) {
@@ -1756,13 +1230,18 @@
       let appState = loadState();
       let activeTab = "spend";
       let expandedOverviewCat = null;
-      let selectedCategory = "essentials";
+      let selectedCategory = appState.categories[0]?.key || "essentials";
       let selectedHistoryMonth = getCurrentYM();
       let historyFilter = "all";
       let historyQuery = "";
       let editingTxId = null;
       let pendingSplitTx = null;
       let pendingConfirmCallback = null;
+      let selectedNewCatColor = "#ec4899";
+
+      function getCatMeta(key) {
+        return appState.categories.find((c) => c.key === key) || { key, label: key, color: "#2563eb", icon: "tag" };
+      }
 
       let toastTimer = null;
       function showToast(msg) {
@@ -1776,12 +1255,8 @@
       function syncThemeControls(resolved) {
         const statusEl = document.getElementById("settingsThemeStatus");
         const toggleBtn = document.getElementById("settingsThemeToggleBtn");
-        if (statusEl) {
-          statusEl.textContent = resolved === "dark" ? "Dark Mode Active" : "Light Mode Active";
-        }
-        if (toggleBtn) {
-          toggleBtn.textContent = resolved === "dark" ? "Switch to Light" : "Switch to Dark";
-        }
+        if (statusEl) statusEl.textContent = resolved === "dark" ? "Dark Mode Active" : "Light Mode Active";
+        if (toggleBtn) toggleBtn.textContent = resolved === "dark" ? "Switch to Light" : "Switch to Dark";
       }
 
       function applyTheme(theme) {
@@ -1797,6 +1272,104 @@
         showToast(appState.theme === "dark" ? "Dark mode enabled" : "Light mode enabled");
       });
 
+      function renderCategorySelector() {
+        const strip = document.getElementById("categorySelector");
+        strip.innerHTML = "";
+        appState.categories.forEach((cat) => {
+          const isActive = cat.key === selectedCategory;
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "cat-pill" + (isActive ? " active" : "");
+          btn.setAttribute("data-cat", cat.key);
+          if (isActive) {
+            btn.style.backgroundColor = cat.color;
+            btn.style.borderColor = cat.color;
+            btn.style.color = "#ffffff";
+          }
+          btn.innerHTML = `
+            <span class="cat-icon-badge" style="background:${hexToRgba(cat.color, 0.16)};color:${cat.color};">${getCategorySvg(cat.icon)}</span>
+            <span class="cat-pill-name">${escapeHTML(cat.label)}</span>
+          `;
+          btn.addEventListener("click", () => selectCategory(cat.key));
+          strip.appendChild(btn);
+        });
+
+        const addBtn = document.createElement("button");
+        addBtn.type = "button";
+        addBtn.className = "cat-pill cat-add-pill";
+        addBtn.id = "openAddCategoryBtn";
+        addBtn.innerHTML = `
+          <span class="cat-icon-badge">+</span>
+          <span class="cat-pill-name">Add</span>
+        `;
+        addBtn.addEventListener("click", () => {
+          document.getElementById("newCatNameInput").value = "";
+          document.getElementById("newCatLimitInput").value = "1500";
+          document.getElementById("addCategoryModal").classList.add("open");
+          document.getElementById("newCatNameInput").focus();
+        });
+        strip.appendChild(addBtn);
+      }
+
+      function renderHistoryFilterRow() {
+        const row = document.getElementById("historyFilterRow");
+        row.innerHTML = "";
+        const items = [{ key: "all", label: "All" }, ...appState.categories];
+        items.forEach((item) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "filter-chip" + (historyFilter === item.key ? " active" : "");
+          btn.setAttribute("data-filter", item.key);
+          btn.textContent = item.label;
+          btn.addEventListener("click", () => {
+            historyFilter = item.key;
+            renderApp();
+          });
+          row.appendChild(btn);
+        });
+      }
+
+      function renderModalLimitsGrid() {
+        const grid = document.getElementById("modalCategoryLimitsGrid");
+        grid.innerHTML = appState.categories.map((cat) => `
+          <div class="field-group">
+            <label class="field-label" for="limitInput_${cat.key}">${escapeHTML(cat.label)}</label>
+            <input type="number" id="limitInput_${cat.key}" class="input-ctrl" min="0" step="50" value="${Number(appState.limits[cat.key] || 0)}" />
+          </div>
+        `).join("");
+      }
+
+      const addCategoryModal = document.getElementById("addCategoryModal");
+      document.getElementById("closeAddCategoryBtn").addEventListener("click", () => addCategoryModal.classList.remove("open"));
+      addCategoryModal.addEventListener("click", (e) => { if (e.target === addCategoryModal) addCategoryModal.classList.remove("open"); });
+
+      document.getElementById("newCatColorSwatches").addEventListener("click", (e) => {
+        const btn = e.target.closest(".swatch-btn");
+        if (!btn) return;
+        selectedNewCatColor = btn.getAttribute("data-color") || "#ec4899";
+        document.querySelectorAll("#newCatColorSwatches .swatch-btn").forEach((b) => b.classList.toggle("active", b === btn));
+      });
+
+      document.getElementById("addCategoryForm").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const name = document.getElementById("newCatNameInput").value.trim();
+        const limit = Math.max(0, Number(document.getElementById("newCatLimitInput").value) || 0);
+        if (!name) {
+          showToast("Enter category name");
+          return;
+        }
+        const key = slugKey(name);
+        appState.categories.push({ key, label: name, defaultLimit: limit, color: selectedNewCatColor, icon: "tag" });
+        appState.limits[key] = limit;
+        selectedCategory = key;
+        saveState();
+        addCategoryModal.classList.remove("open");
+        renderApp();
+        const strip = document.getElementById("categorySelector");
+        strip.scrollLeft = strip.scrollWidth;
+        showToast(`Added ${name}`);
+      });
+
       document.getElementById("ovCategoryCards").addEventListener("click", (e) => {
         const trigger = e.target.closest("[data-toggle-cat]") || e.target.closest(".cat-stat-card");
         if (!trigger) return;
@@ -1808,21 +1381,13 @@
 
       function switchTab(tab) {
         activeTab = tab;
-        document.querySelectorAll(".dock-btn").forEach((btn) => {
-          btn.classList.toggle("active", btn.getAttribute("data-tab") === tab);
-        });
-        document.querySelectorAll(".tab-panel").forEach((panel) => {
-          panel.classList.toggle("active", panel.id === `panel-${tab}`);
-        });
+        document.querySelectorAll(".dock-btn").forEach((btn) => btn.classList.toggle("active", btn.getAttribute("data-tab") === tab));
+        document.querySelectorAll(".tab-panel").forEach((panel) => panel.classList.toggle("active", panel.id === `panel-${tab}`));
         renderApp();
-        if (tab === "history") {
-          scrollSelectedMonthIntoCenter();
-        }
+        if (tab === "history") scrollSelectedMonthIntoCenter();
       }
 
-      document.querySelectorAll(".dock-btn").forEach((btn) => {
-        btn.addEventListener("click", () => switchTab(btn.getAttribute("data-tab")));
-      });
+      document.querySelectorAll(".dock-btn").forEach((btn) => btn.addEventListener("click", () => switchTab(btn.getAttribute("data-tab"))));
 
       const amountInput = document.getElementById("amountInput");
       const dateInput = document.getElementById("dateInput");
@@ -1834,43 +1399,28 @@
 
       function selectCategory(cat) {
         selectedCategory = cat;
-        document.querySelectorAll("#categorySelector .cat-pill").forEach((pill) => {
-          pill.classList.toggle("active", pill.getAttribute("data-cat") === cat);
-        });
+        renderCategorySelector();
         const lim = appState.limits[cat] || 0;
         document.getElementById("catDailyTargetHint").textContent = `${formatDailyAllowance(lim)}/day target`;
       }
 
-      document.querySelectorAll("#categorySelector .cat-pill").forEach((pill) => {
-        pill.addEventListener("click", () => selectCategory(pill.getAttribute("data-cat")));
-      });
-
       document.getElementById("quickAmountChips").addEventListener("click", (e) => {
         const btn = e.target.closest(".tap-chip");
         if (!btn) return;
-        if (btn.hasAttribute("data-clear")) {
-          amountInput.value = "";
-        } else {
-          const addVal = Number(btn.getAttribute("data-add")) || 0;
-          const curVal = Number(amountInput.value) || 0;
-          amountInput.value = curVal + addVal;
-        }
+        if (btn.hasAttribute("data-clear")) amountInput.value = "";
+        else amountInput.value = (Number(amountInput.value) || 0) + (Number(btn.getAttribute("data-add")) || 0);
         updateRoutePreview();
       });
 
       document.getElementById("quickNoteChips").addEventListener("click", (e) => {
         const btn = e.target.closest(".tap-chip");
-        if (!btn) return;
-        noteInput.value = btn.getAttribute("data-note") || "";
+        if (btn) noteInput.value = btn.getAttribute("data-note") || "";
       });
 
       function getSplitCount() {
         if (editingTxId) return 1;
-        const val = splitSelect.value;
-        if (val === "custom") {
-          return Math.max(2, Math.min(36, parseInt(customSplitInput.value, 10) || 2));
-        }
-        return Math.max(1, parseInt(val, 10) || 1);
+        if (splitSelect.value === "custom") return Math.max(2, Math.min(36, parseInt(customSplitInput.value, 10) || 2));
+        return Math.max(1, parseInt(splitSelect.value, 10) || 1);
       }
 
       function updateRoutePreview() {
@@ -1881,22 +1431,17 @@
         const curYM = getCurrentYM();
         const amt = Number(amountInput.value) || 0;
         const count = getSplitCount();
-
         if (editingTxId) {
           box.textContent = `Editing entry · Saves to ${formatMonthLabel(startYM)} at ${chosenTime}.`;
           return;
         }
-
         if (count === 1) {
           const tag = startYM > curYM ? " (Advance Future Month)" : startYM < curYM ? " (Past Month)" : "";
           box.textContent = `Routes to ${formatMonthLabel(startYM)}${tag} at ${chosenTime}.`;
           return;
         }
-
-        const endDate = shiftDateSafely(chosenDate, count - 1);
-        const endYM = extractYM(endDate);
-        const perMonth = amt > 0 ? formatINR(amt / count, 2) : "₹0";
-        box.textContent = `Splits into ${count} months (${formatMonthLabel(startYM)} → ${formatMonthLabel(endYM)}) · ~${perMonth}/month at ${chosenTime}.`;
+        const endYM = extractYM(shiftDateSafely(chosenDate, count - 1));
+        box.textContent = `Splits into ${count} months (${formatMonthLabel(startYM)} → ${formatMonthLabel(endYM)}) · ~${amt > 0 ? formatINR(amt / count, 2) : "₹0"}/month at ${chosenTime}.`;
       }
 
       splitSelect.addEventListener("change", () => {
@@ -1908,10 +1453,7 @@
 
       customSplitInput.addEventListener("input", updateRoutePreview);
       amountInput.addEventListener("input", updateRoutePreview);
-      dateInput.addEventListener("change", () => {
-        updateRoutePreview();
-        renderApp();
-      });
+      dateInput.addEventListener("change", () => { updateRoutePreview(); renderApp(); });
       timeInput.addEventListener("change", updateRoutePreview);
 
       function exitEditMode() {
@@ -1933,28 +1475,17 @@
       document.getElementById("spendForm").addEventListener("submit", (e) => {
         e.preventDefault();
         const amt = Number(amountInput.value);
-        if (!amt || amt <= 0) {
-          showToast("Enter a valid amount");
-          amountInput.focus();
-          return;
-        }
-
+        if (!amt || amt <= 0) { showToast("Enter a valid amount"); amountInput.focus(); return; }
         const chosenDate = dateInput.value || getTodayISO();
         const chosenTime = timeInput.value || getNowTimeHHMM();
         const chosenNote = noteInput.value.trim();
         const targetYM = extractYM(chosenDate);
+        const validKeys = appState.categories.map((c) => c.key);
 
         if (editingTxId) {
           const idx = appState.transactions.findIndex((t) => t.id === editingTxId);
           if (idx !== -1) {
-            appState.transactions[idx] = normalizeTx({
-              ...appState.transactions[idx],
-              category: selectedCategory,
-              amount: Math.round(amt * 100) / 100,
-              date: chosenDate,
-              time: chosenTime,
-              note: chosenNote
-            });
+            appState.transactions[idx] = normalizeTx({ ...appState.transactions[idx], category: selectedCategory, amount: Math.round(amt * 100) / 100, date: chosenDate, time: chosenTime, note: chosenNote }, validKeys);
             saveState();
             selectedHistoryMonth = targetYM;
             exitEditMode();
@@ -1966,14 +1497,7 @@
 
         const count = getSplitCount();
         if (count === 1) {
-          const entry = normalizeTx({
-            id: `${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
-            category: selectedCategory,
-            amount: Math.round(amt * 100) / 100,
-            date: chosenDate,
-            time: chosenTime,
-            note: chosenNote
-          });
+          const entry = normalizeTx({ id: `${Date.now()}_${Math.random().toString(36).slice(2, 7)}`, category: selectedCategory, amount: Math.round(amt * 100) / 100, date: chosenDate, time: chosenTime, note: chosenNote }, validKeys);
           appState.transactions.unshift(entry);
           saveState();
           selectedHistoryMonth = targetYM;
@@ -1989,22 +1513,8 @@
         const shares = splitAmountEvenly(amt, count);
         const seriesId = `series_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`;
         for (let i = count - 1; i >= 0; i--) {
-          const shiftedDate = shiftDateSafely(chosenDate, i);
-          appState.transactions.unshift(
-            normalizeTx({
-              id: `${seriesId}_${i + 1}`,
-              category: selectedCategory,
-              amount: shares[i],
-              date: shiftedDate,
-              time: chosenTime,
-              note: chosenNote,
-              seriesId: seriesId,
-              partIndex: i + 1,
-              totalParts: count
-            })
-          );
+          appState.transactions.unshift(normalizeTx({ id: `${seriesId}_${i + 1}`, category: selectedCategory, amount: shares[i], date: shiftDateSafely(chosenDate, i), time: chosenTime, note: chosenNote, seriesId, partIndex: i + 1, totalParts: count }, validKeys));
         }
-
         saveState();
         selectedHistoryMonth = targetYM;
         amountInput.value = "";
@@ -2020,68 +1530,36 @@
 
       function getMonthStripList() {
         const curYM = getCurrentYM();
-        const ymSet = new Set([
-          shiftYM(curYM, -1),
-          curYM,
-          shiftYM(curYM, 1),
-          shiftYM(curYM, 2),
-          selectedHistoryMonth
-        ]);
+        const ymSet = new Set([shiftYM(curYM, -1), curYM, shiftYM(curYM, 1), shiftYM(curYM, 2), selectedHistoryMonth]);
         appState.transactions.forEach((t) => ymSet.add(extractYM(t.date)));
         return Array.from(ymSet).sort();
       }
 
       function scrollSelectedMonthIntoCenter() {
-        const strip = document.getElementById("historyMonthStrip");
-        const activeBtn = strip.querySelector(".month-tab-pill.active");
-        if (activeBtn && typeof activeBtn.scrollIntoView === "function") {
-          activeBtn.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
-        }
+        const activeBtn = document.getElementById("historyMonthStrip").querySelector(".month-tab-pill.active");
+        if (activeBtn && typeof activeBtn.scrollIntoView === "function") activeBtn.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
       }
 
       function renderHistoryMonthStrip() {
         const strip = document.getElementById("historyMonthStrip");
         const months = getMonthStripList();
         const totalsByMonth = {};
-        appState.transactions.forEach((t) => {
-          const ym = extractYM(t.date);
-          totalsByMonth[ym] = (totalsByMonth[ym] || 0) + t.amount;
-        });
-
+        appState.transactions.forEach((t) => { const ym = extractYM(t.date); totalsByMonth[ym] = (totalsByMonth[ym] || 0) + t.amount; });
         strip.innerHTML = "";
         months.forEach((ym) => {
           const btn = document.createElement("button");
           btn.type = "button";
           btn.className = "month-tab-pill" + (ym === selectedHistoryMonth ? " active" : "");
           const mTotal = totalsByMonth[ym] || 0;
-          const badgeHtml = mTotal > 0 ? `<span class="month-dot"></span><span>${formatINR(mTotal)}</span>` : "";
-          btn.innerHTML = `<span>${formatMonthLabel(ym)}</span>${badgeHtml}`;
-          btn.addEventListener("click", () => {
-            selectedHistoryMonth = ym;
-            renderApp();
-            scrollSelectedMonthIntoCenter();
-          });
+          btn.innerHTML = `<span>${formatMonthLabel(ym)}</span>` + (mTotal > 0 ? `<span class="month-dot"></span><span>${formatINR(mTotal)}</span>` : "");
+          btn.addEventListener("click", () => { selectedHistoryMonth = ym; renderApp(); scrollSelectedMonthIntoCenter(); });
           strip.appendChild(btn);
         });
       }
 
-      document.getElementById("historyFilterRow").addEventListener("click", (e) => {
-        const chip = e.target.closest(".filter-chip");
-        if (!chip) return;
-        historyFilter = chip.getAttribute("data-filter") || "all";
-        document.querySelectorAll("#historyFilterRow .filter-chip").forEach((c) => {
-          c.classList.toggle("active", c === chip);
-        });
-        renderApp();
-      });
-
-      document.getElementById("historySearchInput").addEventListener("input", (e) => {
-        historyQuery = e.target.value || "";
-        renderApp();
-      });
+      document.getElementById("historySearchInput").addEventListener("input", (e) => { historyQuery = e.target.value || ""; renderApp(); });
 
       const splitDeleteModal = document.getElementById("splitDeleteModal");
-
       document.getElementById("dayGroupsContainer").addEventListener("click", (e) => {
         const editBtn = e.target.closest(".edit-btn");
         if (editBtn) {
@@ -2101,15 +1579,13 @@
           switchTab("spend");
           return;
         }
-
         const delBtn = e.target.closest(".del-btn");
         if (delBtn) {
           const tx = appState.transactions.find((t) => t.id === delBtn.getAttribute("data-id"));
           if (!tx) return;
           if (tx.seriesId && tx.totalParts > 1) {
             pendingSplitTx = tx;
-            document.getElementById("splitDeleteDesc").textContent =
-              `Part ${tx.partIndex} of ${tx.totalParts} (${formatINR(tx.amount)}). Delete just this month's entry or all ${tx.totalParts} months?`;
+            document.getElementById("splitDeleteDesc").textContent = `Part ${tx.partIndex} of ${tx.totalParts} (${formatINR(tx.amount)}). Delete just this month's entry or all ${tx.totalParts} months?`;
             splitDeleteModal.classList.add("open");
           } else {
             appState.transactions = appState.transactions.filter((t) => t.id !== tx.id);
@@ -2125,9 +1601,7 @@
         appState.transactions = appState.transactions.filter((t) => t.id !== pendingSplitTx.id);
         pendingSplitTx = null;
         splitDeleteModal.classList.remove("open");
-        saveState();
-        renderApp();
-        showToast("Deleted single month entry");
+        saveState(); renderApp(); showToast("Deleted single month entry");
       });
 
       document.getElementById("delWholeSeriesBtn").addEventListener("click", () => {
@@ -2136,15 +1610,10 @@
         appState.transactions = appState.transactions.filter((t) => t.seriesId !== sid);
         pendingSplitTx = null;
         splitDeleteModal.classList.remove("open");
-        saveState();
-        renderApp();
-        showToast("Deleted entire split series");
+        saveState(); renderApp(); showToast("Deleted entire split series");
       });
 
-      document.getElementById("cancelSplitDelBtn").addEventListener("click", () => {
-        pendingSplitTx = null;
-        splitDeleteModal.classList.remove("open");
-      });
+      document.getElementById("cancelSplitDelBtn").addEventListener("click", () => { pendingSplitTx = null; splitDeleteModal.classList.remove("open"); });
 
       const settingsModal = document.getElementById("settingsModal");
       const confirmModal = document.getElementById("confirmModal");
@@ -2154,29 +1623,21 @@
       document.getElementById("openSettingsBtn").addEventListener("click", () => {
         syncThemeControls(appState.theme);
         document.getElementById("modalBaseBudgetInput").value = appState.baseBudget;
-        document.getElementById("limitInputEssentials").value = appState.limits.essentials;
-        document.getElementById("limitInputExtra").value = appState.limits.extra;
-        document.getElementById("limitInputTransport").value = appState.limits.transport;
+        renderModalLimitsGrid();
         pasteJsonPanel.style.display = "none";
         settingsModal.classList.add("open");
       });
 
-      document.getElementById("closeSettingsBtn").addEventListener("click", () => {
-        settingsModal.classList.remove("open");
-      });
-
-      settingsModal.addEventListener("click", (e) => {
-        if (e.target === settingsModal) settingsModal.classList.remove("open");
-      });
+      document.getElementById("closeSettingsBtn").addEventListener("click", () => settingsModal.classList.remove("open"));
+      settingsModal.addEventListener("click", (e) => { if (e.target === settingsModal) settingsModal.classList.remove("open"); });
 
       document.getElementById("saveLimitsBtn").addEventListener("click", () => {
         const mbVal = Number(document.getElementById("modalBaseBudgetInput").value);
-        if (Number.isFinite(mbVal) && mbVal >= 0) {
-          appState.baseBudget = Math.round(mbVal * 100) / 100;
-        }
-        appState.limits.essentials = Math.max(0, Number(document.getElementById("limitInputEssentials").value) || 0);
-        appState.limits.extra = Math.max(0, Number(document.getElementById("limitInputExtra").value) || 0);
-        appState.limits.transport = Math.max(0, Number(document.getElementById("limitInputTransport").value) || 0);
+        if (Number.isFinite(mbVal) && mbVal >= 0) appState.baseBudget = Math.round(mbVal * 100) / 100;
+        appState.categories.forEach((cat) => {
+          const inp = document.getElementById(`limitInput_${cat.key}`);
+          if (inp) appState.limits[cat.key] = Math.max(0, Number(inp.value) || 0);
+        });
         saveState();
         settingsModal.classList.remove("open");
         renderApp();
@@ -2190,37 +1651,29 @@
         confirmModal.classList.add("open");
       }
 
-      document.getElementById("confirmCancelBtn").addEventListener("click", () => {
-        pendingConfirmCallback = null;
-        confirmModal.classList.remove("open");
-      });
-
+      document.getElementById("confirmCancelBtn").addEventListener("click", () => { pendingConfirmCallback = null; confirmModal.classList.remove("open"); });
       document.getElementById("confirmProceedBtn").addEventListener("click", () => {
         confirmModal.classList.remove("open");
-        if (typeof pendingConfirmCallback === "function") {
-          pendingConfirmCallback();
-        }
+        if (typeof pendingConfirmCallback === "function") pendingConfirmCallback();
         pendingConfirmCallback = null;
       });
 
       function applyImportedBackupText(rawText) {
         const imported = JSON.parse(String(rawText || "{}"));
-        if (!Array.isArray(imported.transactions)) {
-          showToast("Invalid backup JSON");
-          return false;
-        }
-        const defaultLimSum = CATEGORY_META.essentials.defaultLimit + CATEGORY_META.extra.defaultLimit + CATEGORY_META.transport.defaultLimit;
+        if (!Array.isArray(imported.transactions)) { showToast("Invalid backup JSON"); return false; }
+        const categories = normalizeCategories(imported.categories || appState.categories);
+        const validKeys = categories.map((c) => c.key);
+        const limits = {};
+        categories.forEach((c) => { limits[c.key] = Math.max(0, Number(imported.limits?.[c.key] ?? appState.limits[c.key] ?? c.defaultLimit)); });
         appState = {
           theme: imported.theme === "light" ? "light" : appState.theme,
-          baseBudget: Math.max(0, Number(imported.baseBudget ?? appState.baseBudget ?? defaultLimSum)),
-          limits: {
-            essentials: Math.max(0, Number(imported.limits?.essentials ?? appState.limits.essentials)),
-            extra: Math.max(0, Number(imported.limits?.extra ?? appState.limits.extra)),
-            transport: Math.max(0, Number(imported.limits?.transport ?? appState.limits.transport))
-          },
-          transactions: imported.transactions.map(normalizeTx),
+          baseBudget: Math.max(0, Number(imported.baseBudget ?? appState.baseBudget ?? 18000)),
+          categories,
+          limits,
+          transactions: imported.transactions.map((t) => normalizeTx(t, validKeys)),
           incomes: Array.isArray(imported.incomes) ? imported.incomes.map(normalizeIncome) : []
         };
+        if (!validKeys.includes(selectedCategory)) selectedCategory = validKeys[0] || "essentials";
         applyTheme(appState.theme);
         saveState();
         settingsModal.classList.remove("open");
@@ -2238,30 +1691,11 @@
             return;
           }
         } catch (err) {}
-
-        const helper = document.createElement("textarea");
-        helper.value = text;
-        helper.setAttribute("readonly", "");
-        helper.style.position = "fixed";
-        helper.style.opacity = "0";
-        document.body.appendChild(helper);
-        helper.select();
-        let ok = false;
-        try {
-          ok = document.execCommand("copy");
-        } catch (err) {
-          ok = false;
-        }
-        document.body.removeChild(helper);
-        if (ok) {
-          showToast("JSON copied to clipboard");
-        } else {
-          pasteJsonPanel.style.display = "flex";
-          pasteJsonTextarea.value = text;
-          pasteJsonTextarea.focus();
-          pasteJsonTextarea.select();
-          showToast("Select and copy JSON below");
-        }
+        pasteJsonPanel.style.display = "flex";
+        pasteJsonTextarea.value = text;
+        pasteJsonTextarea.focus();
+        pasteJsonTextarea.select();
+        showToast("Copy JSON below");
       });
 
       document.getElementById("togglePasteJsonBtn").addEventListener("click", () => {
@@ -2272,38 +1706,15 @@
 
       document.getElementById("restorePastedJsonBtn").addEventListener("click", () => {
         const content = pasteJsonTextarea.value.trim();
-        if (!content) {
-          showToast("Paste JSON text first");
-          pasteJsonTextarea.focus();
-          return;
-        }
-        try {
-          if (applyImportedBackupText(content)) {
-            pasteJsonTextarea.value = "";
-            pasteJsonPanel.style.display = "none";
-          }
-        } catch (err) {
-          showToast("Invalid JSON format");
-        }
+        if (!content) { showToast("Paste JSON text first"); return; }
+        try { if (applyImportedBackupText(content)) { pasteJsonTextarea.value = ""; pasteJsonPanel.style.display = "none"; } }
+        catch (err) { showToast("Invalid JSON format"); }
       });
 
       document.getElementById("exportMonthCsvBtn").addEventListener("click", () => {
         const list = appState.transactions.filter((t) => extractYM(t.date) === selectedHistoryMonth);
-        if (list.length === 0) {
-          showToast(`No entries in ${formatMonthLabel(selectedHistoryMonth)}`);
-          return;
-        }
-        const rows = [
-          ["Date", "Time", "Category", "Note", "Amount", "Split"],
-          ...list.map((t) => [
-            t.date,
-            t.time,
-            CATEGORY_META[t.category]?.label || t.category,
-            `"${(t.note || "").replace(/"/g, '""')}"`,
-            t.amount,
-            t.seriesId ? `${t.partIndex}/${t.totalParts}` : "Single"
-          ])
-        ];
+        if (!list.length) { showToast(`No entries in ${formatMonthLabel(selectedHistoryMonth)}`); return; }
+        const rows = [["Date", "Time", "Category", "Note", "Amount", "Split"], ...list.map((t) => [t.date, t.time, getCatMeta(t.category).label, `"${(t.note || "").replace(/"/g, '""')}"`, t.amount, t.seriesId ? `${t.partIndex}/${t.totalParts}` : "Single"])];
         downloadFile(rows.map((r) => r.join(",")).join("\n"), `Spend_Analyser_${selectedHistoryMonth}.csv`, "text/csv;charset=utf-8;");
         showToast(`Exported ${selectedHistoryMonth} CSV`);
       });
@@ -2317,67 +1728,38 @@
         const blob = new Blob([content], { type: mime });
         const url = URL.createObjectURL(blob);
         const a = document.createElement("a");
-        a.href = url;
-        a.download = filename;
-        document.body.appendChild(a);
-        a.click();
-        document.body.removeChild(a);
+        a.href = url; a.download = filename;
+        document.body.appendChild(a); a.click(); document.body.removeChild(a);
         setTimeout(() => URL.revokeObjectURL(url), 1000);
       }
 
       const jsonFilePicker = document.getElementById("jsonFilePicker");
-      document.getElementById("importJsonBtn").addEventListener("click", () => {
-        jsonFilePicker.value = "";
-        jsonFilePicker.click();
-      });
-
+      document.getElementById("importJsonBtn").addEventListener("click", () => { jsonFilePicker.value = ""; jsonFilePicker.click(); });
       jsonFilePicker.addEventListener("change", (e) => {
         const file = e.target.files && e.target.files[0];
         if (!file) return;
         const reader = new FileReader();
-        reader.onload = () => {
-          try {
-            applyImportedBackupText(String(reader.result || "{}"));
-          } catch (err) {
-            showToast("Failed to read JSON file");
-          }
-        };
+        reader.onload = () => { try { applyImportedBackupText(String(reader.result || "{}")); } catch (err) { showToast("Failed to read JSON file"); } };
         reader.readAsText(file);
       });
 
       document.getElementById("resetMonthBtn").addEventListener("click", () => {
         const curYM = getCurrentYM();
         const count = appState.transactions.filter((t) => extractYM(t.date) === curYM).length;
-        if (count === 0) {
-          showToast(`${formatMonthLabel(curYM)} is already empty`);
-          return;
-        }
-        openConfirm(
-          `Reset ${formatMonthLabel(curYM)}?`,
-          `Delete ${count} entry/entries in ${formatMonthLabel(curYM)}? Past and future advance months stay safe.`,
-          () => {
-            appState.transactions = appState.transactions.filter((t) => extractYM(t.date) !== curYM);
-            saveState();
-            settingsModal.classList.remove("open");
-            renderApp();
-            showToast(`Reset ${formatMonthLabel(curYM)}`);
-          }
-        );
+        if (!count) { showToast(`${formatMonthLabel(curYM)} is already empty`); return; }
+        openConfirm(`Reset ${formatMonthLabel(curYM)}?`, `Delete ${count} entry/entries in ${formatMonthLabel(curYM)}?`, () => {
+          appState.transactions = appState.transactions.filter((t) => extractYM(t.date) !== curYM);
+          saveState(); settingsModal.classList.remove("open"); renderApp(); showToast(`Reset ${formatMonthLabel(curYM)}`);
+        });
       });
 
       document.getElementById("clearAllDataBtn").addEventListener("click", () => {
-        openConfirm(
-          "Clear All Data?",
-          "This will erase all past, current, and future advance transactions and reset limits to defaults.",
-          () => {
-            appState = getDefaultState();
-            applyTheme(appState.theme);
-            saveState();
-            settingsModal.classList.remove("open");
-            renderApp();
-            showToast("All data cleared");
-          }
-        );
+        openConfirm("Clear All Data?", "Erase all transactions, extra income, and custom categories?", () => {
+          appState = getDefaultState();
+          selectedCategory = appState.categories[0].key;
+          applyTheme(appState.theme);
+          saveState(); settingsModal.classList.remove("open"); renderApp(); showToast("All data cleared");
+        });
       });
 
       const baseBudgetInput = document.getElementById("baseBudgetInput");
@@ -2388,21 +1770,9 @@
       document.getElementById("baseBudgetForm").addEventListener("submit", (e) => {
         e.preventDefault();
         const val = Number(baseBudgetInput.value);
-        if (!Number.isFinite(val) || val < 0) {
-          showToast("Enter valid base budget");
-          return;
-        }
-        const prevSum = appState.limits.essentials + appState.limits.extra + appState.limits.transport;
+        if (!Number.isFinite(val) || val < 0) { showToast("Enter valid base budget"); return; }
         appState.baseBudget = Math.round(val * 100) / 100;
-        if (prevSum > 0 && appState.baseBudget > 0) {
-          const ratio = appState.baseBudget / prevSum;
-          appState.limits.essentials = Math.round(appState.limits.essentials * ratio);
-          appState.limits.extra = Math.round(appState.limits.extra * ratio);
-          appState.limits.transport = Math.max(0, Math.round(appState.baseBudget - appState.limits.essentials - appState.limits.extra));
-        }
-        saveState();
-        renderApp();
-        showToast(`Base budget set to ${formatINR(appState.baseBudget)}`);
+        saveState(); renderApp(); showToast(`Base budget set to ${formatINR(appState.baseBudget)}`);
       });
 
       document.getElementById("quickExtraIncomeChips").addEventListener("click", (e) => {
@@ -2410,60 +1780,27 @@
         if (!chip) return;
         const incAmt = Number(chip.getAttribute("data-inc")) || 0;
         if (incAmt <= 0) return;
-        const incDate = extraIncomeDateInput.value || getTodayISO();
-        const incNote = (extraIncomeNoteInput.value || "").trim() || chip.getAttribute("data-note") || "Extra Income";
-        appState.incomes.unshift(
-          normalizeIncome({
-            id: `inc_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
-            amount: incAmt,
-            date: incDate,
-            note: incNote
-          })
-        );
-        saveState();
-        extraIncomeNoteInput.value = "";
-        renderApp();
-        showToast(`Added +₹${incAmt.toLocaleString("en-IN")} to budget pool`);
+        appState.incomes.unshift(normalizeIncome({ id: `inc_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`, amount: incAmt, date: extraIncomeDateInput.value || getTodayISO(), note: (extraIncomeNoteInput.value || "").trim() || "Extra Income" }));
+        saveState(); extraIncomeNoteInput.value = ""; renderApp(); showToast(`Added +₹${incAmt.toLocaleString("en-IN")}`);
       });
 
       document.getElementById("extraIncomeForm").addEventListener("submit", (e) => {
         e.preventDefault();
         const amt = Number(extraIncomeAmountInput.value);
-        if (!amt || amt <= 0) {
-          showToast("Enter extra income amount");
-          extraIncomeAmountInput.focus();
-          return;
-        }
-        const incDate = extraIncomeDateInput.value || getTodayISO();
-        const incNote = extraIncomeNoteInput.value.trim() || "Extra Income";
-        appState.incomes.unshift(
-          normalizeIncome({
-            id: `inc_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
-            amount: Math.round(amt * 100) / 100,
-            date: incDate,
-            note: incNote
-          })
-        );
-        saveState();
-        extraIncomeAmountInput.value = "";
-        extraIncomeNoteInput.value = "";
-        extraIncomeDateInput.value = getTodayISO();
-        renderApp();
-        showToast(`Added +${formatINR(amt)} extra income`);
+        if (!amt || amt <= 0) { showToast("Enter extra income amount"); return; }
+        appState.incomes.unshift(normalizeIncome({ id: `inc_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`, amount: Math.round(amt * 100) / 100, date: extraIncomeDateInput.value || getTodayISO(), note: extraIncomeNoteInput.value.trim() || "Extra Income" }));
+        saveState(); extraIncomeAmountInput.value = ""; extraIncomeNoteInput.value = ""; extraIncomeDateInput.value = getTodayISO(); renderApp(); showToast(`Added +${formatINR(amt)}`);
       });
 
       document.getElementById("extraIncomeList").addEventListener("click", (e) => {
         const delBtn = e.target.closest(".del-income-btn");
         if (!delBtn) return;
-        const incId = delBtn.getAttribute("data-id");
-        appState.incomes = appState.incomes.filter((i) => i.id !== incId);
-        saveState();
-        renderApp();
-        showToast("Extra income removed");
+        appState.incomes = appState.incomes.filter((i) => i.id !== delBtn.getAttribute("data-id"));
+        saveState(); renderApp(); showToast("Extra income removed");
       });
 
       function escapeHTML(str) {
-        return str.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+        return String(str || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
       }
 
       function renderApp() {
@@ -2471,131 +1808,90 @@
         const todayISO = getTodayISO();
         const curMonthName = formatMonthLabel(curYM);
 
-        document.getElementById("catDailyTargetHint").textContent =
-          `${formatDailyAllowance(appState.limits[selectedCategory] || 0)}/day target`;
+        renderCategorySelector();
+        renderHistoryFilterRow();
+
+        document.getElementById("catDailyTargetHint").textContent = `${formatDailyAllowance(appState.limits[selectedCategory] || 0)}/day target`;
 
         const curMonthTxs = appState.transactions.filter((t) => extractYM(t.date) === curYM);
-        const catSpent = { essentials: 0, extra: 0, transport: 0 };
-        const catTodaySpent = { essentials: 0, extra: 0, transport: 0 };
+        const catSpent = {};
+        const catTodaySpent = {};
+        appState.categories.forEach((c) => { catSpent[c.key] = 0; catTodaySpent[c.key] = 0; });
 
         curMonthTxs.forEach((t) => {
           if (Object.prototype.hasOwnProperty.call(catSpent, t.category)) {
             catSpent[t.category] += t.amount;
-            if (t.date === todayISO) {
-              catTodaySpent[t.category] += t.amount;
-            }
+            if (t.date === todayISO) catTodaySpent[t.category] += t.amount;
           }
         });
 
         const curMonthIncomes = appState.incomes.filter((inc) => extractYM(inc.date) === curYM);
         const curExtraIncome = curMonthIncomes.reduce((sum, inc) => sum + inc.amount, 0);
-        const catSumLimit = appState.limits.essentials + appState.limits.extra + appState.limits.transport;
+        const catSumLimit = appState.categories.reduce((sum, c) => sum + (Number(appState.limits[c.key]) || 0), 0);
         const baseLimit = appState.baseBudget > 0 ? appState.baseBudget : catSumLimit;
         const totalLimit = baseLimit + curExtraIncome;
-        const totalSpent = catSpent.essentials + catSpent.extra + catSpent.transport;
+        const totalSpent = Object.values(catSpent).reduce((sum, v) => sum + v, 0);
         const totalRem = totalLimit - totalSpent;
-        const threeCatsRem = catSumLimit - totalSpent;
+        const catsRem = catSumLimit - totalSpent;
         const pctUsed = totalLimit > 0 ? Math.min(100, (totalSpent / totalLimit) * 100) : 0;
         const pctLeft = totalLimit > 0 ? Math.max(0, Math.round(((totalLimit - totalSpent) / totalLimit) * 100)) : 0;
 
-        if (document.activeElement !== baseBudgetInput) {
-          baseBudgetInput.value = baseLimit;
-        }
+        if (document.activeElement !== baseBudgetInput) baseBudgetInput.value = baseLimit;
         document.getElementById("extraIncomeTotalBadge").textContent = `Extra: +${formatINR(curExtraIncome)}`;
 
         const incListEl = document.getElementById("extraIncomeList");
-        if (curMonthIncomes.length === 0) {
-          incListEl.innerHTML = `<div class="tx-time">No extra income added for ${curMonthName}.</div>`;
-        } else {
-          incListEl.innerHTML = curMonthIncomes
-            .map((inc) => `
+        incListEl.innerHTML = curMonthIncomes.length === 0
+          ? `<div class="tx-time">No extra income added for ${curMonthName}.</div>`
+          : curMonthIncomes.map((inc) => `
               <div class="tx-item" style="background: var(--bg-subtle); border: 1px solid var(--border-hairline); border-radius: 12px; padding: 10px 12px;">
-                <div class="tx-left">
-                  <div class="tx-note">${escapeHTML(inc.note || "Extra Income")}</div>
-                  <div class="tx-time">${inc.date}</div>
-                </div>
-                <div class="tx-right">
-                  <span class="tx-amount" style="color: #10b981;">+${formatINR(inc.amount)}</span>
-                  <button type="button" class="mini-icon-btn del-income-btn" data-id="${inc.id}" aria-label="Delete Income" title="Delete">✕</button>
-                </div>
+                <div class="tx-left"><div class="tx-note">${escapeHTML(inc.note || "Extra Income")}</div><div class="tx-time">${inc.date}</div></div>
+                <div class="tx-right"><span class="tx-amount" style="color:#10b981;">+${formatINR(inc.amount)}</span><button type="button" class="mini-icon-btn del-income-btn" data-id="${inc.id}">✕</button></div>
               </div>
-            `)
-            .join("");
-        }
+            `).join("");
 
         document.getElementById("spendMonthRemLabel").textContent = `${curMonthName} Remaining`;
         document.getElementById("spendMonthRemVal").textContent = formatINR(totalRem);
-        document.getElementById("spendBudgetRatioText").textContent =
-          curExtraIncome > 0
-            ? `${formatINR(totalSpent)} spent of ${formatINR(totalLimit)} (${formatINR(baseLimit)} + ${formatINR(curExtraIncome)})`
-            : `${formatINR(totalSpent)} spent of ${formatINR(totalLimit)} budget`;
+        document.getElementById("spendBudgetRatioText").textContent = curExtraIncome > 0 ? `${formatINR(totalSpent)} spent of ${formatINR(totalLimit)} (${formatINR(baseLimit)} + ${formatINR(curExtraIncome)})` : `${formatINR(totalSpent)} spent of ${formatINR(totalLimit)} budget`;
         document.getElementById("spendProgressFill").style.width = `${pctUsed}%`;
 
         const activeEntryDate = dateInput.value || todayISO;
-        const entryDateTotal = appState.transactions
-          .filter((t) => t.date === activeEntryDate)
-          .reduce((sum, t) => sum + t.amount, 0);
-        const datePrefix = activeEntryDate === todayISO
-          ? "Today"
-          : `${activeEntryDate.slice(8, 10)}/${activeEntryDate.slice(5, 7)}`;
+        const entryDateTotal = appState.transactions.filter((t) => t.date === activeEntryDate).reduce((sum, t) => sum + t.amount, 0);
+        const datePrefix = activeEntryDate === todayISO ? "Today" : `${activeEntryDate.slice(8, 10)}/${activeEntryDate.slice(5, 7)}`;
         document.getElementById("spendTodayBadge").textContent = `${datePrefix}: ${formatINR(entryDateTotal)}`;
 
         document.getElementById("ovMonthLabel").textContent = curMonthName;
         document.getElementById("ovPctLeftBadge").textContent = totalRem < 0 ? "Over limit" : `${pctLeft}% left`;
         document.getElementById("ovRemainingVal").textContent = formatINR(totalRem);
-        document.getElementById("ovCatsRemVal").textContent = formatINR(threeCatsRem);
+        document.getElementById("ovCatsRemLabel").textContent = `${appState.categories.length} Cats Rem`;
+        document.getElementById("ovCatsRemVal").textContent = formatINR(catsRem);
         document.getElementById("ovProgressFill").style.width = `${pctUsed}%`;
         document.getElementById("ovSpentVal").textContent = formatINR(totalSpent);
         document.getElementById("ovLimitVal").textContent = formatINR(totalLimit);
 
         const ovContainer = document.getElementById("ovCategoryCards");
         ovContainer.innerHTML = "";
-        ["essentials", "extra", "transport"].forEach((key) => {
-          const lim = appState.limits[key];
-          const spent = catSpent[key];
+        appState.categories.forEach((cat) => {
+          const key = cat.key;
+          const lim = Number(appState.limits[key]) || 0;
+          const spent = catSpent[key] || 0;
           const rem = lim - spent;
-          const todayVal = catTodaySpent[key];
+          const todayVal = catTodaySpent[key] || 0;
           const dailyTarget = formatDailyAllowance(lim);
           const barPct = lim > 0 ? Math.min(100, (spent / lim) * 100) : 0;
-
           const isExpanded = expandedOverviewCat === key;
-          const catItems = curMonthTxs
-            .filter((t) => t.category === key)
-            .slice()
-            .sort((a, b) => (b.date + b.time).localeCompare(a.date + a.time));
+          const catItems = curMonthTxs.filter((t) => t.category === key).slice().sort((a, b) => (b.date + b.time).localeCompare(a.date + a.time));
 
-          let drawerRowsHtml = "";
-          if (catItems.length === 0) {
-            drawerRowsHtml = `<div class="cat-tx-mini-meta" style="padding: 6px 2px;">No ${CATEGORY_META[key].label} spends in ${curMonthName}.</div>`;
-          } else {
+          let drawerRowsHtml = `<div class="cat-tx-mini-meta" style="padding: 6px 2px;">No ${escapeHTML(cat.label)} spends in ${curMonthName}.</div>`;
+          if (catItems.length) {
             const groupsByDate = new Map();
-            catItems.forEach((tx) => {
-              if (!groupsByDate.has(tx.date)) groupsByDate.set(tx.date, []);
-              groupsByDate.get(tx.date).push(tx);
-            });
-            const orderedDates = Array.from(groupsByDate.keys()).sort((a, b) => b.localeCompare(a));
-            drawerRowsHtml = orderedDates.map((dKey) => {
+            catItems.forEach((tx) => { if (!groupsByDate.has(tx.date)) groupsByDate.set(tx.date, []); groupsByDate.get(tx.date).push(tx); });
+            drawerRowsHtml = Array.from(groupsByDate.keys()).sort((a, b) => b.localeCompare(a)).map((dKey) => {
               const dItems = groupsByDate.get(dKey);
               const dTotal = dItems.reduce((acc, item) => acc + item.amount, 0);
-              const rows = dItems.map((tx) => {
-                const splitInfo = tx.seriesId && tx.totalParts > 1 ? ` &middot; Part ${tx.partIndex}/${tx.totalParts}` : "";
-                return `
-                  <div class="cat-tx-mini-row">
-                    <div class="cat-tx-mini-left">
-                      <div class="cat-tx-mini-title">${escapeHTML(tx.note || CATEGORY_META[key].label)}</div>
-                      <div class="cat-tx-mini-meta">${tx.time}${splitInfo}</div>
-                    </div>
-                    <div class="cat-tx-mini-amt">${formatINR(tx.amount)}</div>
-                  </div>
-                `;
-              }).join("");
               return `
-                <div style="display:flex; flex-direction:column; gap:5px; margin-top:4px;">
-                  <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.74rem; font-weight:700; color:var(--text-secondary); padding:2px 2px;">
-                    <span>${formatDayHeader(dKey)}</span>
-                    <span style="color:var(--text-primary);">${formatINR(dTotal)}</span>
-                  </div>
-                  ${rows}
+                <div style="display:flex;flex-direction:column;gap:5px;margin-top:4px;">
+                  <div style="display:flex;justify-content:space-between;font-size:0.74rem;font-weight:700;color:var(--text-secondary);"><span>${formatDayHeader(dKey)}</span><span style="color:var(--text-primary);">${formatINR(dTotal)}</span></div>
+                  ${dItems.map((tx) => `<div class="cat-tx-mini-row"><div class="cat-tx-mini-left"><div class="cat-tx-mini-title">${escapeHTML(tx.note || cat.label)}</div><div class="cat-tx-mini-meta">${tx.time}${tx.seriesId && tx.totalParts > 1 ? ` · Part ${tx.partIndex}/${tx.totalParts}` : ""}</div></div><div class="cat-tx-mini-amt">${formatINR(tx.amount)}</div></div>`).join("")}
                 </div>
               `;
             }).join("");
@@ -2607,41 +1903,19 @@
           card.innerHTML = `
             <div class="cat-stat-head">
               <div class="cat-stat-title-wrap">
-                <span class="cat-stat-icon ${key}">${CATEGORY_META[key].svg}</span>
-                <span class="cat-stat-name">${CATEGORY_META[key].label}</span>
+                <span class="cat-stat-icon" style="background:${hexToRgba(cat.color, 0.16)};color:${cat.color};">${getCategorySvg(cat.icon)}</span>
+                <span class="cat-stat-name">${escapeHTML(cat.label)}</span>
               </div>
-              <div class="cat-stat-head-right">
-                <button type="button" class="cat-arrow-btn ${isExpanded ? "expanded" : ""}" data-toggle-cat="${key}" aria-label="Toggle ${CATEGORY_META[key].label} transactions" title="View transactions">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-                    <polyline points="9 18 15 12 9 6"></polyline>
-                  </svg>
-                </button>
-              </div>
+              <button type="button" class="cat-arrow-btn ${isExpanded ? "expanded" : ""}" data-toggle-cat="${key}">›</button>
             </div>
             <div class="cat-stat-grid">
-              <div class="stat-box">
-                <span>Spent</span>
-                <strong>${formatINR(spent)}</strong>
-              </div>
-              <div class="stat-box">
-                <span>Limit</span>
-                <strong>${formatINR(lim)}</strong>
-              </div>
-              <div class="stat-box">
-                <span>Remaining</span>
-                <strong>${formatINR(rem)}</strong>
-              </div>
+              <div class="stat-box"><span>Spent</span><strong>${formatINR(spent)}</strong></div>
+              <div class="stat-box"><span>Limit</span><strong>${formatINR(lim)}</strong></div>
+              <div class="stat-box"><span>Remaining</span><strong>${formatINR(rem)}</strong></div>
             </div>
-            <div class="progress-track">
-              <div class="progress-fill" style="width: ${barPct}%; background-color: ${CATEGORY_META[key].colorVar};"></div>
-            </div>
-            <div class="cat-stat-foot">
-              <span>Today: ${formatINR(todayVal)} vs ${dailyTarget}</span>
-              <span>${lim > 0 ? Math.round((spent / lim) * 100) : 0}% used</span>
-            </div>
-            <div class="cat-tx-drawer ${isExpanded ? "open" : ""}" id="ovDrawer-${key}">
-              ${drawerRowsHtml}
-            </div>
+            <div class="progress-track"><div class="progress-fill" style="width:${barPct}%;background-color:${cat.color};"></div></div>
+            <div class="cat-stat-foot"><span>Today: ${formatINR(todayVal)} vs ${dailyTarget}</span><span>${lim > 0 ? Math.round((spent / lim) * 100) : 0}% used</span></div>
+            <div class="cat-tx-drawer ${isExpanded ? "open" : ""}">${drawerRowsHtml}</div>
           `;
           ovContainer.appendChild(card);
         });
@@ -2649,12 +1923,9 @@
         renderHistoryMonthStrip();
 
         const histMonthTxs = appState.transactions.filter((t) => extractYM(t.date) === selectedHistoryMonth);
-        const histMonthInc = appState.incomes
-          .filter((inc) => extractYM(inc.date) === selectedHistoryMonth)
-          .reduce((sum, inc) => sum + inc.amount, 0);
-        const histMonthLimit = baseLimit + histMonthInc;
+        const histMonthInc = appState.incomes.filter((inc) => extractYM(inc.date) === selectedHistoryMonth).reduce((sum, inc) => sum + inc.amount, 0);
         const histSpent = histMonthTxs.reduce((sum, t) => sum + t.amount, 0);
-        const histRem = histMonthLimit - histSpent;
+        const histRem = (baseLimit + histMonthInc) - histSpent;
 
         document.getElementById("histMonthSpentLabel").textContent = `${formatMonthLabel(selectedHistoryMonth)} Spent`;
         document.getElementById("histMonthSpentVal").textContent = formatINR(histSpent);
@@ -2664,88 +1935,59 @@
         const filtered = histMonthTxs.filter((t) => {
           if (historyFilter !== "all" && t.category !== historyFilter) return false;
           if (!q) return true;
-          const noteMatch = (t.note || "").toLowerCase().includes(q);
-          const catMatch = (CATEGORY_META[t.category]?.label || "").toLowerCase().includes(q);
-          const dateMatch = t.date.includes(q);
-          return noteMatch || catMatch || dateMatch;
+          return (t.note || "").toLowerCase().includes(q) || getCatMeta(t.category).label.toLowerCase().includes(q) || t.date.includes(q);
         });
 
         document.getElementById("histListHeading").textContent = `${formatMonthLabel(selectedHistoryMonth)} Logs`;
         document.getElementById("histCountText").textContent = `${filtered.length} ${filtered.length === 1 ? "entry" : "entries"}`;
 
         const groupsContainer = document.getElementById("dayGroupsContainer");
-        if (filtered.length === 0) {
+        if (!filtered.length) {
           groupsContainer.innerHTML = `<div class="empty-state">No spends found for ${formatMonthLabel(selectedHistoryMonth)}.</div>`;
           return;
         }
 
         const byDate = new Map();
-        filtered.forEach((tx) => {
-          if (!byDate.has(tx.date)) byDate.set(tx.date, []);
-          byDate.get(tx.date).push(tx);
-        });
-
-        const sortedDates = Array.from(byDate.keys()).sort((a, b) => b.localeCompare(a));
+        filtered.forEach((tx) => { if (!byDate.has(tx.date)) byDate.set(tx.date, []); byDate.get(tx.date).push(tx); });
         groupsContainer.innerHTML = "";
 
-        sortedDates.forEach((dateISO) => {
+        Array.from(byDate.keys()).sort((a, b) => b.localeCompare(a)).forEach((dateISO) => {
           const dayItems = byDate.get(dateISO).slice().sort((a, b) => b.time.localeCompare(a.time));
           const daySum = dayItems.reduce((sum, item) => sum + item.amount, 0);
-
           const block = document.createElement("div");
           block.className = "day-block";
-
-          const header = document.createElement("div");
-          header.className = "day-header";
-          header.innerHTML = `
-            <span class="day-date-label">${formatDayHeader(dateISO)}</span>
-            <span class="day-total-label">${formatINR(daySum)}</span>
-          `;
-          block.appendChild(header);
-
+          block.innerHTML = `<div class="day-header"><span class="day-date-label">${formatDayHeader(dateISO)}</span><span class="day-total-label">${formatINR(daySum)}</span></div>`;
           const card = document.createElement("div");
           card.className = "day-card";
-
           dayItems.forEach((tx) => {
-            const isAdvance = extractYM(tx.date) > curYM;
-            const advBadge = isAdvance ? `<span class="badge solid">Advance</span>` : "";
-            const splitBadge = tx.seriesId && tx.totalParts > 1
-              ? `<span class="badge">Part ${tx.partIndex}/${tx.totalParts}</span>`
-              : "";
-            const titleText = tx.note ? escapeHTML(tx.note) : CATEGORY_META[tx.category]?.label || "Spend";
-
+            const cat = getCatMeta(tx.category);
+            const advBadge = extractYM(tx.date) > curYM ? `<span class="badge solid">Advance</span>` : "";
+            const splitBadge = tx.seriesId && tx.totalParts > 1 ? `<span class="badge">Part ${tx.partIndex}/${tx.totalParts}</span>` : "";
             const row = document.createElement("div");
             row.className = "tx-item";
             row.innerHTML = `
               <div class="tx-left">
-                <div class="tx-tags">
-                  <span class="badge cat-${tx.category}">${CATEGORY_META[tx.category]?.svg || ""}${CATEGORY_META[tx.category]?.label || tx.category}</span>
-                  ${advBadge}
-                  ${splitBadge}
-                </div>
-                <div class="tx-note">${titleText}</div>
+                <div class="tx-tags"><span class="badge" style="background:${hexToRgba(cat.color, 0.16)};color:${cat.color};border-color:transparent;">${getCategorySvg(cat.icon)}${escapeHTML(cat.label)}</span>${advBadge}${splitBadge}</div>
+                <div class="tx-note">${escapeHTML(tx.note || cat.label)}</div>
                 <div class="tx-time">${tx.time}</div>
               </div>
               <div class="tx-right">
                 <span class="tx-amount">${formatINR(tx.amount)}</span>
-                <button type="button" class="mini-icon-btn edit-btn" data-id="${tx.id}" aria-label="Edit" title="Edit">✎</button>
-                <button type="button" class="mini-icon-btn del-btn" data-id="${tx.id}" aria-label="Delete" title="Delete">✕</button>
+                <button type="button" class="mini-icon-btn edit-btn" data-id="${tx.id}">✎</button>
+                <button type="button" class="mini-icon-btn del-btn" data-id="${tx.id}">✕</button>
               </div>
             `;
             card.appendChild(row);
           });
-
           block.appendChild(card);
           groupsContainer.appendChild(block);
         });
       }
 
-      registerInlineServiceWorker();
       applyTheme(appState.theme);
       dateInput.value = getTodayISO();
       extraIncomeDateInput.value = getTodayISO();
       timeInput.value = getNowTimeHHMM();
-      selectCategory("essentials");
       updateRoutePreview();
       renderApp();
     })();
