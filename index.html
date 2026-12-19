@@ -545,8 +545,8 @@
 
           <div class="lime-split-col right">
             <span class="lime-col-label">Budget Balance</span>
-            <div class="lime-col-amount" id="spendCatsSpentVal">₹0</div>
-            <div class="lime-col-sub" id="spendCatsRemVal">Remaining: ₹18,000</div>
+            <div class="lime-col-amount" id="spendCatsRemVal">₹18,000</div>
+            <div class="lime-col-sub" id="spendCatsSpentVal">Spend: ₹0</div>
           </div>
         </div>
 
@@ -686,8 +686,8 @@
 
           <div class="lime-split-col right">
             <span class="lime-col-label">Budget Balance</span>
-            <div class="lime-col-amount" id="ovCatsSpentVal">₹0</div>
-            <div class="lime-col-sub" id="ovCatsRemVal">Remaining: ₹18,000</div>
+            <div class="lime-col-amount" id="ovCatsRemVal">₹18,000</div>
+            <div class="lime-col-sub" id="ovCatsSpentVal">Spend: ₹0</div>
           </div>
         </div>
 
@@ -1473,8 +1473,8 @@
         document.getElementById("spendAvailTotalVal").textContent = formatINR(totalAvailableBalance);
         document.getElementById("spendAvailSpentVal").textContent = `Spent: ${formatINR(totalSpent)}`;
         document.getElementById("spendAvailRemVal").textContent = `Remaining: ${formatINR(availRemaining)}`;
-        document.getElementById("spendCatsSpentVal").textContent = formatINR(totalSpent);
-        document.getElementById("spendCatsRemVal").textContent = `Remaining: ${formatINR(catsRemaining)}`;
+        document.getElementById("spendCatsRemVal").textContent = formatINR(catsRemaining);
+        document.getElementById("spendCatsSpentVal").textContent = `Spend: ${formatINR(totalSpent)}`;
         document.getElementById("spendProgressFill").style.width = `${pctUsed}%`;
         document.getElementById("spendPoolBreakdownVal").textContent = `${formatINR(baseLimit)} + ${formatINR(curExtraIncome)}`;
         document.getElementById("spendCatsLimitVal").textContent = formatINR(catSumLimit);
@@ -1485,8 +1485,8 @@
         document.getElementById("ovAvailTotalVal").textContent = formatINR(totalAvailableBalance);
         document.getElementById("ovAvailSpentVal").textContent = `Spent: ${formatINR(totalSpent)}`;
         document.getElementById("ovAvailRemVal").textContent = `Remaining: ${formatINR(availRemaining)}`;
-        document.getElementById("ovCatsSpentVal").textContent = formatINR(totalSpent);
-        document.getElementById("ovCatsRemVal").textContent = `Remaining: ${formatINR(catsRemaining)}`;
+        document.getElementById("ovCatsRemVal").textContent = formatINR(catsRemaining);
+        document.getElementById("ovCatsSpentVal").textContent = `Spend: ${formatINR(totalSpent)}`;
         document.getElementById("ovProgressFill").style.width = `${pctUsed}%`;
         document.getElementById("ovSpentVal").textContent = formatINR(totalSpent);
         document.getElementById("ovLimitVal").textContent = formatINR(totalAvailableBalance);
